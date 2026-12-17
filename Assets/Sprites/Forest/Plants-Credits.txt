@@ -1,0 +1,6 @@
+Flowers by SpiderDave (CC0)
+https://lpc.opengameart.org/content/flowers
+Original file: https://lpc.opengameart.org/sites/default/files/plants_2.png
+
+Plants.png uses 12 x 24 pixel cells. Preserve the native resolution and point filtering.
+Wildflowers uses six static meshes with UVs following the opaque plant silhouettes.

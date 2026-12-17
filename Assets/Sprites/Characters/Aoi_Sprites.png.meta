@@ -1,0 +1,3812 @@
+fileFormatVersion: 2
+guid: 80cd140c95072a4418171c4a92eff8c6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aoi_Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 711
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f2bec21ab90019419f45b6f149af748
+      internalID: -1764758998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 711
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8f16e9f0047ce044a83574b6bf29974
+      internalID: -1874086640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 711
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b32fd1186ffa174459f9cb39fa28c0b6
+      internalID: -2073390385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 711
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ed700fdf36347c45a437225905b1b22
+      internalID: 2047170260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 711
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df68a220b95d5e4ba2cf86fdfff5e8f
+      internalID: 1877494362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 711
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c26c8fe0b8726814fa93be5c9d35ca40
+      internalID: 382803917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 711
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c47cec0c25d1ad245b6f179d13d4c70d
+      internalID: 398257942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 711
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a731e016670e5404cbd2640ec049bca4
+      internalID: 170566180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 711
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0b1140e786c8841a9ea6d22a83520c
+      internalID: 2037790991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 711
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ca2c3c527391345b35817359032b59
+      internalID: 751901631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 667
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e2713790f4ea604a893549db750281e
+      internalID: -889103980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 667
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f633bcfe8d19f1408f5fc53e865e454
+      internalID: -567039281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 668
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4450d7b790983fc4ebd6fffa717a2405
+      internalID: -1042716756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 668
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0bf05d14fe5add4f8a9c7c5e426e0c9
+      internalID: -825854433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 667
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c59d8cda7ed2f241a16c115f5a9714e
+      internalID: 658848295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 668
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fea44f6380ece84c815c105d364d08c
+      internalID: 1768228460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 668
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40eaffd9cca46e0469e3063396500590
+      internalID: -1206275873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 667
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 865fb7954567dfa40b3f1e3cc477ae20
+      internalID: -2109258144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 668
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5187673270e26d4e94c9e3637869401
+      internalID: -487199349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 668
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab597b877ce40f49b53004328cdf1ef
+      internalID: -1691435825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 623
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 428fad08a8250f9409b5609c7db447ef
+      internalID: -785225335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 624
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ffcb51ade0bc544992b8355678956b3
+      internalID: -1309929504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 624
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae0249385c75f648b5b88d756541ddd
+      internalID: -141270786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 623
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60ffd68a3c8352745b54ae496c7ec763
+      internalID: -1991844438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 623
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4700cc4b1c39eb24290c76ed1fee9c3e
+      internalID: -1454517466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 623
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac85c3d52e44664dbce0c32099e38f2
+      internalID: 556717447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 624
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aca9203aaf70047469aa6227d7d3e19c
+      internalID: -1913943285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 624
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7e8243b7cb326f4eaa9aa5c4f866d4e
+      internalID: 787938762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 624
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e36acd86b0d72114b960b278be1453c1
+      internalID: 2003620033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 623
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc5cc6b45e5fc94a95aff9c9985a5bd
+      internalID: -1004878656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 579
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc9c0c979f87bdc4d8f7bd4e441b682d
+      internalID: 241528147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 579
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9318281b6fe4054faa2223fb8c0b1f3
+      internalID: 71460234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 579
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2023db6c55e22f243b6b6735d091d28b
+      internalID: -2002301827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 579
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d365e449705c8534ab71f0599f3ff9d0
+      internalID: -1226293387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 579
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c00bd0303fd24b54ba0e21ce9ede5a5c
+      internalID: -149940223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 580
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1a4ae25b32ced4db074611fdd3fd5f
+      internalID: 1627859585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 579
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff5ad6e827bee0141b441cb342fd3172
+      internalID: -737523160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 579
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97c41a86586f686429d6f6cfac5ee818
+      internalID: -817905344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_38
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 580
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681024885e6531d4cb325fd31c7f09c2
+      internalID: 565292982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_39
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 579
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d44033ef9b7f9ba499a8abf2e9cc7d2f
+      internalID: 578284907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_40
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 535
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf0ca1a56e548ec45bf37622185a76b1
+      internalID: 1568327921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_41
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 535
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b156d3331e706334f9705fe6d41d727c
+      internalID: 1450034600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_42
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 535
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb800f2d13a7f3847bfb50b21b805819
+      internalID: 1813812984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_43
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 535
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2c98194b3e5b304693412a5d74bd0c7
+      internalID: 509627799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_44
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 535
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a6e74f1c0734ef4388cf6b3ccd26710
+      internalID: 575295743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_45
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 535
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d285f7d3be3b4419e8cb4233a69c98
+      internalID: -86866449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_46
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 535
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7029f06fb6fefd347a1f50ada787b8d8
+      internalID: -924257135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_47
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 535
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adecddf996cd1be46b6f2904dc64180a
+      internalID: 195098424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_48
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 535
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c373c6c2e69886440a8650fcc654f822
+      internalID: 1569391358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_49
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 535
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f95fb6a046ef524f8d7f60ca2e86c8e
+      internalID: -1516134816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_50
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 491
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcf04039aeacb8a4f899fd69761401d8
+      internalID: 1764610159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_51
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 491
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb72108d62b5e35489428f21169f6b0b
+      internalID: 233504916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_52
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 491
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dedb7f4e415c5324f90ad91cfa28cd15
+      internalID: 2136584705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_53
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 491
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7064b3d743b4fe240ad75b76f20aeef7
+      internalID: 1293117576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_54
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 491
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6fd0b1544e460743abee0d77c17b775
+      internalID: 1269737778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_55
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 491
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65bc7493e7bd2e14092b9b80fefe2480
+      internalID: 1116092319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_56
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 491
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 144d624dc8f5d0543b6b3f1fd51339a6
+      internalID: 1176303931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_57
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 491
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49147d470d131c044a41e3b90b4b55b2
+      internalID: -1592672048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_58
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 491
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d2a95d18c3951345b75ba4357df12c4
+      internalID: 1227123444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_59
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 491
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83ef2804493a2c7499776ace93feb6b0
+      internalID: 1158132024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 448
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c78c4fb70f9520741800f3b7f0d8792d
+      internalID: -204752602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_61
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 447
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d913564a28d8e1841911f3dac055c14f
+      internalID: -1203714598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_62
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 447
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfa614184d887074e9570ab82b4f9072
+      internalID: 1494566364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_63
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 447
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac5cd7f9cff7bf4faec06cffbc49702
+      internalID: 20941206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_64
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 447
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b45bcf71e0c36b488e097a2df7c7554
+      internalID: 1027599860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_65
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 447
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9077e26f1280e04dbafbc92011f747e
+      internalID: 556058708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_66
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 447
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa875c5833b0f074bbfd554377f76a34
+      internalID: 2001035865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_67
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 448
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c5e331abbd671e4d876fa83af5ede5b
+      internalID: -437903974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_68
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 455
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc2de05666f91d641a4c980e5823651b
+      internalID: -1483168129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_69
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 447
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86029b4d1bd8ec344ad717135897b062
+      internalID: 1889531528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_70
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 403
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44b3da100820a4e4382b6a2c203d8f6b
+      internalID: -88166599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_71
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 403
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f32a942314c7f8344801f3235dc63930
+      internalID: -1790044765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_72
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 403
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c47d0c6fd9e0874792c1f2c5e7bf23d
+      internalID: -1916992068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_73
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 403
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e7f5b85e376c754f95518f650fb317f
+      internalID: -636880228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_74
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 403
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8561ae6b328f3345b9871c1dfecf5a9
+      internalID: -2122191328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_75
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 403
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b35d61f7caf76f94a937a12f5c16e400
+      internalID: -2129177460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_76
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 403
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89cf37c8a8843334e8426d646d18536e
+      internalID: 453909474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_77
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 403
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7384cbfe028b3bc48b160067a3415307
+      internalID: 580466129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_78
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 403
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70e37d51fccf020458fba992c6f268fd
+      internalID: 11244385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_79
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 403
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d03ead625e5c1d4dad804efd118ee31
+      internalID: 358016331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_80
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 359
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4995f6ae246e5c74f88e06e21a2b1e22
+      internalID: 1365111212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_81
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cde31d79ba72bd438e715eb127e3c6a
+      internalID: 123733298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_82
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f0b4f4a8adfd2499556fa24d5598eb
+      internalID: 1832684816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_83
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 359
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b4c287fda3fbd46b338a5942370703
+      internalID: 1826066452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_84
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 276941755e0764843b8b8e2d70e5f6be
+      internalID: -177732585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_85
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e31875f68bae8e446af44cbc3107dfa9
+      internalID: 10451763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_86
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 359
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb3ad9bc1a6c6a4cab0d8da6e10f760
+      internalID: 218628535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_87
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46db35515af348c4f91cd97975f0e7f2
+      internalID: 419508525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_88
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1d32892fa123ce43b8fe4c821ca58a1
+      internalID: 709161115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_89
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 359
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 030906d14963efd4da3cef5a7ba1c457
+      internalID: 1738507474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_90
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 316
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3043780e199546b498c5544247da728c
+      internalID: -1515873217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_91
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 316
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6041c25b57b57e04f88a22f3938325a2
+      internalID: 459335945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_92
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 315
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc38431ed4ba03e4999914e7ccc1cdca
+      internalID: 314405483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_93
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 315
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0acc9fd69700fab4786900d59b63e728
+      internalID: -670664925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_94
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 315
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32dfbdd8714818d44954a5538aa7bf78
+      internalID: 73021468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_95
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 316
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 450d6ed2b22850444adac3c964301edd
+      internalID: 1334865181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_96
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 316
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e30382f85d53bb4e950c20ed22465bc
+      internalID: 1443787238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_97
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 316
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0cb6d6daa66d1d41ab7be05c501329f
+      internalID: -809297518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_98
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 315
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a51de79f42c7b24ca05b3df1cdf6f93
+      internalID: 1455987497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_99
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 315
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76606c55ff4c0de429509629c4f81789
+      internalID: -1284756254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_100
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 271
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a3e09ef3c74bb0489914b485f4c79f5
+      internalID: 680077032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_101
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 271
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7464174b8ae63b74cbb369cb506a9d29
+      internalID: -924249942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_102
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 271
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ef50762e5068e47b2cadcf4f99d60e
+      internalID: 115032189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_103
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 271
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2670b1f8eff87d541801a664803a31bb
+      internalID: 819542201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_104
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 272
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd595f1feeb11c4ea9b8045f8cd6858
+      internalID: -1632785539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_105
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 271
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7f17cdcd87ef64c98628237c500b1d
+      internalID: -1820703151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_106
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 271
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afaa4b1580620694fa231311cfa99467
+      internalID: -929440443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_107
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 272
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e5d48dcefd81fc43847fd0f34135c2a
+      internalID: -1231650259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_108
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 271
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a181c609a578d5c46932761c1cf2b704
+      internalID: 1377219111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_109
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 271
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74edec39a8965b047937b987a32f1ad9
+      internalID: 1857398520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_110
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 224
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657515ed92dca804abcb4b78ea23087b
+      internalID: -877894061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_111
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdcd20fb837213d488dc8b29e61eba30
+      internalID: 815373369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_112
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7add00e5cea413340b599d65583f4a43
+      internalID: 1245931866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_113
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de508ef55a900ab488aa30d76fa4e865
+      internalID: 321778898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_114
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5cbbbcf58edbd7429063cde2bae64e1
+      internalID: -1144444055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_115
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2fbf5ce5cf88b9449878008ea87f295
+      internalID: 1487500499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_116
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64ed5c3f4208d904b9f1d63a6eb9f5a8
+      internalID: 593499523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_117
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab473a18298c5a2438c744db6e24f3a2
+      internalID: 1865772513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_118
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8653b2778af370f4fb0fe08fbbe2135d
+      internalID: 1629582184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_119
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 232
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b1feb1c2b86c8f41a030d7500074cc3
+      internalID: 114686144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_120
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 182
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c7d3aa6edfef7247a282cbf5b461b6c
+      internalID: -699635408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_121
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 182
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3bdcf0494dd61e4fa994de2dcddab9a
+      internalID: -10432460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_122
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 182
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75db4b6b4475b0141ab6d0cbc860d390
+      internalID: -1052320170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_123
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 182
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05c68dd8ee8bf73408a85255f4cb9736
+      internalID: -1020511903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_124
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 182
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed5b44b1f0899b40903185cf93610d3
+      internalID: -2034411124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_125
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 182
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3004bdfa3fea31047b2df2e91f8da9cb
+      internalID: 63729190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_126
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 182
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd80d540e20a6943bb6aef3590bc1d9
+      internalID: 448268127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_127
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 182
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4011e3fa2f69f049bf3d6f0aeac6b86
+      internalID: 1161050327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_128
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 182
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c978a2e72d36a04ab348e57118eeee7
+      internalID: -1020521706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_129
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 182
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f81fb7354e6cfa4c9fe46f8e48a91ca
+      internalID: 1273344048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_130
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 138
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7134399d57f5664fa85458057fd36bd
+      internalID: -1218776001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_131
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 139
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d22d7c3f345fe846854a7e6746c67c6
+      internalID: 1637370530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_132
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 138
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1533c29ec297a4a4c82f015718b4555f
+      internalID: -541589188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_133
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 138
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5766edded58fe448a6c6d182fa652cd
+      internalID: 1485659909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_134
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 138
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98de922b5fa73a64c87609056a831bd2
+      internalID: -1609877446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_135
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 138
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ec61f6825e092648932856d49b8a763
+      internalID: -433892482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_136
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 146
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6ad31b643e8dbe4ebc8c408bd3fb1e5
+      internalID: -959738949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_137
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 146
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f9608ce7793c034f987a4766d238e73
+      internalID: 998426722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_138
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 146
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7218a3b90fa5a774586c14c94f918a82
+      internalID: -959582602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_139
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 146
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56096e3b687eda843ba9ce3140d2e73c
+      internalID: -603947476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_140
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 94
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b148c60b14e185f4eb7af352c26ab65e
+      internalID: 1026423412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_141
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 94
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b6fd2327c7a96a4b8d2652894ed04f2
+      internalID: 1916774997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_142
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 94
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb2c6746a0a54843b5571ec3cbea2e1
+      internalID: 1596012166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_143
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 94
+        width: 44
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6800b91a4b9d02943bf7f4d170f8102d
+      internalID: -1030712566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_144
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 94
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99993087c5ca3b440ba7f604338c3212
+      internalID: -125707454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_145
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 50
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd3f57b63496b1843a261d2ba07ddf14
+      internalID: -1295551287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_146
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 50
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d4a192f73329b468a7286a13415cb8
+      internalID: 1366262280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_147
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 50
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adf0e9be5cee7d341bbd39d520e970f7
+      internalID: 83567376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_148
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 50
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d467d1692ecd644dbb45eeb2f0ba909
+      internalID: -992628535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_149
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 58
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06772cdfe1a2a084da9f51da655032ff
+      internalID: -1372430823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_150
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 6
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7352a3cf8e29b142a4526f789abe249
+      internalID: -159673753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_151
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 6
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01557d145af39b4fa87a73d68761dd0
+      internalID: -1444593034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_152
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 6
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4296c7f3f5e314f90015d7b4de6d89
+      internalID: -2178457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_153
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 14
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc2c763fb455d549aca6eb390cef662
+      internalID: -180034824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_154
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 14
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b97f782c10a0a4fa9dc641533aa321
+      internalID: -1814293738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_155
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 14
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43f8a5504d64224ea28888362c1e7f4
+      internalID: 1863816083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_156
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 14
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c89a294eab3bad4b9a71dfd32c9fdf3
+      internalID: -2107832233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_157
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 14
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da1667cf27b801f45b7b13d90b2f1f9a
+      internalID: -1151086094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_158
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 14
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87f3dddbb73b71040ae1b01fce2a2275
+      internalID: 29109143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aoi_Sprites_159
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 14
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dc1120f3a91a06409b256f51f976f9f
+      internalID: -1542149838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 34f9aeaa224be5e4fbf3427b61661e39
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Aoi_Sprites_0: -1764758998
+      Aoi_Sprites_1: -1874086640
+      Aoi_Sprites_10: -889103980
+      Aoi_Sprites_100: 680077032
+      Aoi_Sprites_101: -924249942
+      Aoi_Sprites_102: 115032189
+      Aoi_Sprites_103: 819542201
+      Aoi_Sprites_104: -1632785539
+      Aoi_Sprites_105: -1820703151
+      Aoi_Sprites_106: -929440443
+      Aoi_Sprites_107: -1231650259
+      Aoi_Sprites_108: 1377219111
+      Aoi_Sprites_109: 1857398520
+      Aoi_Sprites_11: -567039281
+      Aoi_Sprites_110: -877894061
+      Aoi_Sprites_111: 815373369
+      Aoi_Sprites_112: 1245931866
+      Aoi_Sprites_113: 321778898
+      Aoi_Sprites_114: -1144444055
+      Aoi_Sprites_115: 1487500499
+      Aoi_Sprites_116: 593499523
+      Aoi_Sprites_117: 1865772513
+      Aoi_Sprites_118: 1629582184
+      Aoi_Sprites_119: 114686144
+      Aoi_Sprites_12: -1042716756
+      Aoi_Sprites_120: -699635408
+      Aoi_Sprites_121: -10432460
+      Aoi_Sprites_122: -1052320170
+      Aoi_Sprites_123: -1020511903
+      Aoi_Sprites_124: -2034411124
+      Aoi_Sprites_125: 63729190
+      Aoi_Sprites_126: 448268127
+      Aoi_Sprites_127: 1161050327
+      Aoi_Sprites_128: -1020521706
+      Aoi_Sprites_129: 1273344048
+      Aoi_Sprites_13: -825854433
+      Aoi_Sprites_130: -1218776001
+      Aoi_Sprites_131: 1637370530
+      Aoi_Sprites_132: -541589188
+      Aoi_Sprites_133: 1485659909
+      Aoi_Sprites_134: -1609877446
+      Aoi_Sprites_135: -433892482
+      Aoi_Sprites_136: -959738949
+      Aoi_Sprites_137: 998426722
+      Aoi_Sprites_138: -959582602
+      Aoi_Sprites_139: -603947476
+      Aoi_Sprites_14: 658848295
+      Aoi_Sprites_140: 1026423412
+      Aoi_Sprites_141: 1916774997
+      Aoi_Sprites_142: 1596012166
+      Aoi_Sprites_143: -1030712566
+      Aoi_Sprites_144: -125707454
+      Aoi_Sprites_145: -1295551287
+      Aoi_Sprites_146: 1366262280
+      Aoi_Sprites_147: 83567376
+      Aoi_Sprites_148: -992628535
+      Aoi_Sprites_149: -1372430823
+      Aoi_Sprites_15: 1768228460
+      Aoi_Sprites_150: -159673753
+      Aoi_Sprites_151: -1444593034
+      Aoi_Sprites_152: -2178457
+      Aoi_Sprites_153: -180034824
+      Aoi_Sprites_154: -1814293738
+      Aoi_Sprites_155: 1863816083
+      Aoi_Sprites_156: -2107832233
+      Aoi_Sprites_157: -1151086094
+      Aoi_Sprites_158: 29109143
+      Aoi_Sprites_159: -1542149838
+      Aoi_Sprites_16: -1206275873
+      Aoi_Sprites_17: -2109258144
+      Aoi_Sprites_18: -487199349
+      Aoi_Sprites_19: -1691435825
+      Aoi_Sprites_2: -2073390385
+      Aoi_Sprites_20: -785225335
+      Aoi_Sprites_21: -1309929504
+      Aoi_Sprites_22: -141270786
+      Aoi_Sprites_23: -1991844438
+      Aoi_Sprites_24: -1454517466
+      Aoi_Sprites_25: 556717447
+      Aoi_Sprites_26: -1913943285
+      Aoi_Sprites_27: 787938762
+      Aoi_Sprites_28: 2003620033
+      Aoi_Sprites_29: -1004878656
+      Aoi_Sprites_3: 2047170260
+      Aoi_Sprites_30: 241528147
+      Aoi_Sprites_31: 71460234
+      Aoi_Sprites_32: -2002301827
+      Aoi_Sprites_33: -1226293387
+      Aoi_Sprites_34: -149940223
+      Aoi_Sprites_35: 1627859585
+      Aoi_Sprites_36: -737523160
+      Aoi_Sprites_37: -817905344
+      Aoi_Sprites_38: 565292982
+      Aoi_Sprites_39: 578284907
+      Aoi_Sprites_4: 1877494362
+      Aoi_Sprites_40: 1568327921
+      Aoi_Sprites_41: 1450034600
+      Aoi_Sprites_42: 1813812984
+      Aoi_Sprites_43: 509627799
+      Aoi_Sprites_44: 575295743
+      Aoi_Sprites_45: -86866449
+      Aoi_Sprites_46: -924257135
+      Aoi_Sprites_47: 195098424
+      Aoi_Sprites_48: 1569391358
+      Aoi_Sprites_49: -1516134816
+      Aoi_Sprites_5: 382803917
+      Aoi_Sprites_50: 1764610159
+      Aoi_Sprites_51: 233504916
+      Aoi_Sprites_52: 2136584705
+      Aoi_Sprites_53: 1293117576
+      Aoi_Sprites_54: 1269737778
+      Aoi_Sprites_55: 1116092319
+      Aoi_Sprites_56: 1176303931
+      Aoi_Sprites_57: -1592672048
+      Aoi_Sprites_58: 1227123444
+      Aoi_Sprites_59: 1158132024
+      Aoi_Sprites_6: 398257942
+      Aoi_Sprites_60: -204752602
+      Aoi_Sprites_61: -1203714598
+      Aoi_Sprites_62: 1494566364
+      Aoi_Sprites_63: 20941206
+      Aoi_Sprites_64: 1027599860
+      Aoi_Sprites_65: 556058708
+      Aoi_Sprites_66: 2001035865
+      Aoi_Sprites_67: -437903974
+      Aoi_Sprites_68: -1483168129
+      Aoi_Sprites_69: 1889531528
+      Aoi_Sprites_7: 170566180
+      Aoi_Sprites_70: -88166599
+      Aoi_Sprites_71: -1790044765
+      Aoi_Sprites_72: -1916992068
+      Aoi_Sprites_73: -636880228
+      Aoi_Sprites_74: -2122191328
+      Aoi_Sprites_75: -2129177460
+      Aoi_Sprites_76: 453909474
+      Aoi_Sprites_77: 580466129
+      Aoi_Sprites_78: 11244385
+      Aoi_Sprites_79: 358016331
+      Aoi_Sprites_8: 2037790991
+      Aoi_Sprites_80: 1365111212
+      Aoi_Sprites_81: 123733298
+      Aoi_Sprites_82: 1832684816
+      Aoi_Sprites_83: 1826066452
+      Aoi_Sprites_84: -177732585
+      Aoi_Sprites_85: 10451763
+      Aoi_Sprites_86: 218628535
+      Aoi_Sprites_87: 419508525
+      Aoi_Sprites_88: 709161115
+      Aoi_Sprites_89: 1738507474
+      Aoi_Sprites_9: 751901631
+      Aoi_Sprites_90: -1515873217
+      Aoi_Sprites_91: 459335945
+      Aoi_Sprites_92: 314405483
+      Aoi_Sprites_93: -670664925
+      Aoi_Sprites_94: 73021468
+      Aoi_Sprites_95: 1334865181
+      Aoi_Sprites_96: 1443787238
+      Aoi_Sprites_97: -809297518
+      Aoi_Sprites_98: 1455987497
+      Aoi_Sprites_99: -1284756254
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

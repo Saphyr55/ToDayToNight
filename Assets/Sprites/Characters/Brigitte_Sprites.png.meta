@@ -1,0 +1,3352 @@
+fileFormatVersion: 2
+guid: ca53f9a22dad6144eba9598a7a6a4d07
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Brigitte_Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 634
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bb399a45f07f0f40bbab340e2e76d7e
+      internalID: 1420965643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 634
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f59985bfdbe45a14bbab1dd561e98884
+      internalID: -783277217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 634
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5210a4da527dccd4ba1049ca86179ce5
+      internalID: -1021082181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 634
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95833fc252e6330449aefdf22cfa5529
+      internalID: -732601242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 634
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f583474f662ca046a3815276e85ddbc
+      internalID: -366576935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 634
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa00a87b45d7ac349867374918c97f66
+      internalID: 1774361947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 634
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77f09d32c04004644bd459472043c580
+      internalID: 679760801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 634
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9200f700ad6d3e4d94ebeba66654a10
+      internalID: -28482460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 634
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f4cde3790553c4bb6bfd327c9f029d
+      internalID: 458846276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 634
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5681154f86116ec4daa8852c4d173dbc
+      internalID: 432070380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 590
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ae9aee1911e674b9585240e4f1d1b3
+      internalID: 1538145141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 590
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 308fd1ee65cd06141b6d807c27b3e3d5
+      internalID: 1274585838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 591
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b0b6738a0710f479f475806c91674e
+      internalID: -1194425309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 591
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e14e6a8469a51234b9b9b6c44d058ac2
+      internalID: 528389019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 590
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a2d92933ce9a2a4a906fdf64bfeb205
+      internalID: 18241984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 591
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3486b394a552f40a4ca7056e2be2df
+      internalID: -1940478197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 591
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc698627f8de5794ebf3ee6798035e89
+      internalID: 1601001177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 590
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27c23b4ed9def6f4f8e059ef5eee5891
+      internalID: -1925088527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 591
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adfa4cd169369494c8a91ee26b14a487
+      internalID: -406550674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 591
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e624fc6ae613a847889bccc24ef915c
+      internalID: 782662619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 546
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd730100dceb534f9c2ed9c4b3bd346
+      internalID: -1401492932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 547
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42f5df9ea38aa4f41a51590c652966a3
+      internalID: 1094243229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 547
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5132225e8f7cdb642b91e5d17cda3339
+      internalID: 1043633020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 546
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f37113b21a62249969461c3691ea7a
+      internalID: -274760375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 546
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3f66014d8d7584e8a2df5ffebcbc94
+      internalID: -819410849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 546
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f7ecb57e4372b4a836c8f24d009fe4
+      internalID: 1499493601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 547
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10d2add1d722c2541a2c089c66821f87
+      internalID: 1105456827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 547
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d5c0c592f038d84eb3e5780722436aa
+      internalID: -2018265320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 547
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 830925c5c4ad2564285ec1f8701311dd
+      internalID: -1257898935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 546
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 994feb8402ff9e546a5794bcb9436506
+      internalID: -1951674048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 502
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55d9f9faf6cea94f92daa9b0757df4e
+      internalID: -489712067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 502
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c57648b21cbc9a84dbd6e3b41a20029d
+      internalID: -2107543675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 502
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e19237039eeb7694cb41093547f119a1
+      internalID: 722848999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 502
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b485111b2c3c6a74984656b92ce5c4f4
+      internalID: 1131276386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 502
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d17996372c4fba741b6c27b7f9a1261a
+      internalID: -1394882071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 503
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2baa5ac7c89813e4b871c8fbec4891cf
+      internalID: -690161457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 502
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f07342fff5828f44392974bb9042b97e
+      internalID: 91576954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 502
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aefc1c0cd47021e448bda98ba7464af7
+      internalID: 337210433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_38
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 503
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6947808cbb8847a40a1d382d3c75e5ad
+      internalID: 102047886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_39
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 502
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d13311f83261648a1496104007295c
+      internalID: -63996409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_40
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 458
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c3ec81703b7ae4da266c7560b56419
+      internalID: -1230216684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_41
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 458
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97ee8a1196b87749b8d12e9973faf09
+      internalID: 1183518873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_42
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 458
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b7530527450d243a9e31b089e2cfc5
+      internalID: 278627322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_43
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 458
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c774e782b7a0c4d4ca7c5631fa5f27a4
+      internalID: 1227743892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_44
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 458
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf1e7d5c5060741438094677389f9cba
+      internalID: -712310338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_45
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 458
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81ca3a8e37a7e7d46a0d0605534f3afe
+      internalID: 952034400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_46
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 458
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 045def4cf5ac05e49870fac18405004a
+      internalID: -310535270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_47
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 458
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848a70295af495e4ab61fe17d3e778c5
+      internalID: 1886743498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_48
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 458
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981707ba4a1763d459a62c95f5a390ae
+      internalID: -1707150665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_49
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 458
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb2a6f98639d7f49b882ad9dbfc56f6
+      internalID: -2105526650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_50
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 414
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e97fb3da182de064da6715430b64102b
+      internalID: -213983026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_51
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 414
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1359246057882834286788244d3dbefd
+      internalID: 618649526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_52
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 416
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1bf4ab94ca541844912bfe3194d565d
+      internalID: -287102723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_53
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 416
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 652bc7da112ccba47ac6467166b867a9
+      internalID: 1427009970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_54
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 415
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715648f1971c06846ae15e37d7789b1d
+      internalID: 1319685601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_55
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 414
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e6f37e32f23de4d964e1e8ed94035c
+      internalID: -1005043705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_56
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 414
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f479436393e5946970f810af2e3f09
+      internalID: -1880682835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_57
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 414
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ad723cdbafbf714189bcd5ac0e09e7b
+      internalID: 680288631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_58
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 414
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50517bacc2848f94294a07cdb208abb1
+      internalID: 74828020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_59
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 414
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6688c020d81ecbc408a97ac4563cb4f0
+      internalID: 1253962878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 371
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b5fd5b84936564e80a940dd0d799f0
+      internalID: 52611927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_61
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 370
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4812e2ec09ad9484cb3d331655537cd1
+      internalID: -330637539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_62
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 370
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e8d0a9b91f709b4a8c52d913dddc6b7
+      internalID: -1877025201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_63
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 370
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe38ae7ea5dd9d48b1d77ab2bc4b78e
+      internalID: -1311640539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_64
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 370
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 562db324bfc7cba4aa7bf4f122884180
+      internalID: -1036185350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_65
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 370
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b9f2c5a5e234d849902df0fc50af05e
+      internalID: -1245886951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_66
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 370
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce594b4b882f574aa9ebad088986eed
+      internalID: -10107776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_67
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 371
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f6a23aa0fc457549b4596891e36c5e1
+      internalID: 1397365617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_68
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 378
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f610f2f1b4dffe341aa0965acfcdee16
+      internalID: -1132978007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_69
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 370
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b98691eb94bef94da15dd77c1fa67e8
+      internalID: -1797505766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_70
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 326
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 322a6ef5fcda55e4ba32d0b44cacca68
+      internalID: 938878243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_71
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 326
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d12a16f6c8c9164387e3481a6f4c1e5
+      internalID: -1263590251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_72
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 326
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e66584359ecc184448dabfec1fcec7f3
+      internalID: -1726634630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_73
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 326
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d3821c5dbac0741919ca3dc27ad9bc
+      internalID: -933714805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_74
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 326
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 338056b3da4356e4d84009264712c7a5
+      internalID: 1711362823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_75
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 326
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5090df6875c8ed4485ab17ea3c1a8dd
+      internalID: 1925767546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_76
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 326
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8946c1d068035b54f93ab05bf881e5dc
+      internalID: -1187723670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_77
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 326
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05022b8ead19f5040a08a50f0a3b10c1
+      internalID: 1232137178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_78
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 326
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94ce94156205bc34f8b05666949bde4f
+      internalID: -94363439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_79
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 326
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e92d0d30ec18c7b499af7d06758a8c7e
+      internalID: 712181802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_80
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 282
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a387bae862663084ba8e07279d2761b3
+      internalID: 1346304506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_81
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 283
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e82bbf595082b144befb4632435ae4b
+      internalID: 1444059541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_82
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 283
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1abcb7d60e1c8043ba2534a2eb8e288
+      internalID: -309698327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_83
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 282
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b5632bd9f83c949adc8484e22a73bc
+      internalID: -1320764039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_84
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 283
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daaccee550924c946beb934db5af28c3
+      internalID: -812572615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_85
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 283
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eea573ac4e606724c8bea35dd77a2f50
+      internalID: -157561485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_86
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 282
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be59e466d670923419696a17b4e3165c
+      internalID: 1626513604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_87
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 283
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06c965f859f78e14b830d42d6432a0af
+      internalID: -1336733196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_88
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 283
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbf346cd1bac35f4a8c37fa8ae5976b3
+      internalID: 1025521904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_89
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 282
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 136f5ce05a19c4849a761bed77a244d0
+      internalID: 438228330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_90
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 239
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f0c3a289df88640902aa6aa479ae96
+      internalID: -131165710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_91
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 239
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9769dfbe611813d4c8e973194009641d
+      internalID: 7516379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_92
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 238
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99b3b730c440a4b428518da27def4727
+      internalID: 476382812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_93
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 238
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f780e150dbeda4a97b92758ae977bf
+      internalID: -1059252802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_94
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 238
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b78a5be1952286f469e8af51c55f9a1e
+      internalID: -1642323580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_95
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 239
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41a7c3ea3d664424ea6b380b6e52513c
+      internalID: 2021761639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_96
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 239
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59b0ee51d10ea3a43934497b83275b0e
+      internalID: 952114299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_97
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 239
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1ac1e9bd8479c40a967cd1f121aede
+      internalID: 1516741417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_98
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 238
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd23e4f702e6604791501f2122a27ab
+      internalID: -1782626283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_99
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 238
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06b14c09cfafb0d4681e7c8cef177939
+      internalID: 1178027548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_100
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 194
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbffedb216b1c2a4bb77ac0a5c7fd73a
+      internalID: -1334034664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_101
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 194
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d91acd59b4c1ec44906bb99f066e0ff
+      internalID: -2074021018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_102
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 194
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82967970830f645438442a0d640d6244
+      internalID: 1529010577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_103
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 194
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e22002850576d9d40a28d5bdccdc42f1
+      internalID: -1976496166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_104
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 195
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8324c7b62ee5c4fab949954af1f08c
+      internalID: 835132758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_105
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 194
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 208024575b185a0459aaa1b930861fba
+      internalID: 675804285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_106
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 194
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1e216ab55129b945beec6c3c34a685c
+      internalID: 2077508780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_107
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 195
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eed3e7d8813b16846bd93791e84369bc
+      internalID: 966233998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_108
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 194
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a1bc6d26ba30bb47bf2e077959e726c
+      internalID: -1609065354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_109
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 194
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d22dc9b5b452804a92cd8cdc4c189eb
+      internalID: 474427507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_110
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 148
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 467b6ca490144404f9bc1b86274006a5
+      internalID: 1078926940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_111
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 148
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda585a3cf8297b419a65c93144487c9
+      internalID: 1190568140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_112
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 148
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbfcd09e269c2d541865deba1282207a
+      internalID: 948530186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_113
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 148
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62092c3dffb685439acc77153bebbe0
+      internalID: 1601101365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_114
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 148
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaa065109b871a245a726b056a4af5cd
+      internalID: -2030195052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_115
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 148
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e8c464366b9d6747b2dd7952f3a00b2
+      internalID: 74690145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_116
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 148
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c5ef8e1caf4c554c94e6f8bc93847e2
+      internalID: -796805018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_117
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 148
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac10bd3c36daa1b4b8b83acb0d611ecf
+      internalID: 1840513214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_118
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 148
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5d0733304e5ebb4091c383575e69ac0
+      internalID: 1507748261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_119
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 148
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ebeb6cb54a5d6045b402fa1b7c51bb3
+      internalID: 377531839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_120
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 104
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 826ffc86422d1884daab8bffd7e7ef79
+      internalID: -1297695072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_121
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 105
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24006ac97f360da4292c4e4f3ba0e93f
+      internalID: 809802796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_122
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 104
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c4e6c8105786e947957ff7f83e3f33a
+      internalID: -572813760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_123
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 104
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edd9ba5c3fec45843bb5384aa0546ecb
+      internalID: -578357744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_124
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 104
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa72321fdb6a3eb4c8ef3c2519af11dc
+      internalID: -505064958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_125
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 104
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4d95e87d43c664d84abe4636c4a000
+      internalID: 1659254421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_126
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 112
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed84a73d0873dfc46ae50d73c5983a80
+      internalID: -47370796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_127
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 112
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e126e6df68e7ec46bf72c166169143c
+      internalID: 204908131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_128
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 112
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72789abd56f92ff48a78a7a1df79df06
+      internalID: -478071893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_129
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 112
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a34f56ccd5022ee4290f42ef1b02ace2
+      internalID: 1251912972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_130
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 61
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63fc5757c126bf54eb7d24e9244e2912
+      internalID: 16158966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_131
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 60
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abf66352386dec049b2c469d9061643d
+      internalID: -940282819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_132
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 60
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04675c72b3196a845a8161fed44978ab
+      internalID: -92392929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_133
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 60
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f97a226a25cae542a175245bf156d40
+      internalID: -1893363521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_134
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 60
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e00f323ce691e4641abca91b21da92eb
+      internalID: 397879831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_135
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 16
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 041cdf2f39ca6844aa56e5eac37ac7e0
+      internalID: -1460111803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_136
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 16
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5272940d75a24e649973d33b71e22800
+      internalID: 1286339692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_137
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 17
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d07342001ff4d48a7f06321437afa4
+      internalID: 2104710069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_138
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 16
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 404738766e7efea45bc4ba8f5917c9cd
+      internalID: 287415174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brigitte_Sprites_139
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 24
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d91dccd16e85b445865f3bcecd4163c
+      internalID: -155023604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4584ffeddfa050441a88a122cbf6c315
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Brigitte_Sprites_0: 1420965643
+      Brigitte_Sprites_1: -783277217
+      Brigitte_Sprites_10: 1538145141
+      Brigitte_Sprites_100: -1334034664
+      Brigitte_Sprites_101: -2074021018
+      Brigitte_Sprites_102: 1529010577
+      Brigitte_Sprites_103: -1976496166
+      Brigitte_Sprites_104: 835132758
+      Brigitte_Sprites_105: 675804285
+      Brigitte_Sprites_106: 2077508780
+      Brigitte_Sprites_107: 966233998
+      Brigitte_Sprites_108: -1609065354
+      Brigitte_Sprites_109: 474427507
+      Brigitte_Sprites_11: 1274585838
+      Brigitte_Sprites_110: 1078926940
+      Brigitte_Sprites_111: 1190568140
+      Brigitte_Sprites_112: 948530186
+      Brigitte_Sprites_113: 1601101365
+      Brigitte_Sprites_114: -2030195052
+      Brigitte_Sprites_115: 74690145
+      Brigitte_Sprites_116: -796805018
+      Brigitte_Sprites_117: 1840513214
+      Brigitte_Sprites_118: 1507748261
+      Brigitte_Sprites_119: 377531839
+      Brigitte_Sprites_12: -1194425309
+      Brigitte_Sprites_120: -1297695072
+      Brigitte_Sprites_121: 809802796
+      Brigitte_Sprites_122: -572813760
+      Brigitte_Sprites_123: -578357744
+      Brigitte_Sprites_124: -505064958
+      Brigitte_Sprites_125: 1659254421
+      Brigitte_Sprites_126: -47370796
+      Brigitte_Sprites_127: 204908131
+      Brigitte_Sprites_128: -478071893
+      Brigitte_Sprites_129: 1251912972
+      Brigitte_Sprites_13: 528389019
+      Brigitte_Sprites_130: 16158966
+      Brigitte_Sprites_131: -940282819
+      Brigitte_Sprites_132: -92392929
+      Brigitte_Sprites_133: -1893363521
+      Brigitte_Sprites_134: 397879831
+      Brigitte_Sprites_135: -1460111803
+      Brigitte_Sprites_136: 1286339692
+      Brigitte_Sprites_137: 2104710069
+      Brigitte_Sprites_138: 287415174
+      Brigitte_Sprites_139: -155023604
+      Brigitte_Sprites_14: 18241984
+      Brigitte_Sprites_15: -1940478197
+      Brigitte_Sprites_16: 1601001177
+      Brigitte_Sprites_17: -1925088527
+      Brigitte_Sprites_18: -406550674
+      Brigitte_Sprites_19: 782662619
+      Brigitte_Sprites_2: -1021082181
+      Brigitte_Sprites_20: -1401492932
+      Brigitte_Sprites_21: 1094243229
+      Brigitte_Sprites_22: 1043633020
+      Brigitte_Sprites_23: -274760375
+      Brigitte_Sprites_24: -819410849
+      Brigitte_Sprites_25: 1499493601
+      Brigitte_Sprites_26: 1105456827
+      Brigitte_Sprites_27: -2018265320
+      Brigitte_Sprites_28: -1257898935
+      Brigitte_Sprites_29: -1951674048
+      Brigitte_Sprites_3: -732601242
+      Brigitte_Sprites_30: -489712067
+      Brigitte_Sprites_31: -2107543675
+      Brigitte_Sprites_32: 722848999
+      Brigitte_Sprites_33: 1131276386
+      Brigitte_Sprites_34: -1394882071
+      Brigitte_Sprites_35: -690161457
+      Brigitte_Sprites_36: 91576954
+      Brigitte_Sprites_37: 337210433
+      Brigitte_Sprites_38: 102047886
+      Brigitte_Sprites_39: -63996409
+      Brigitte_Sprites_4: -366576935
+      Brigitte_Sprites_40: -1230216684
+      Brigitte_Sprites_41: 1183518873
+      Brigitte_Sprites_42: 278627322
+      Brigitte_Sprites_43: 1227743892
+      Brigitte_Sprites_44: -712310338
+      Brigitte_Sprites_45: 952034400
+      Brigitte_Sprites_46: -310535270
+      Brigitte_Sprites_47: 1886743498
+      Brigitte_Sprites_48: -1707150665
+      Brigitte_Sprites_49: -2105526650
+      Brigitte_Sprites_5: 1774361947
+      Brigitte_Sprites_50: -213983026
+      Brigitte_Sprites_51: 618649526
+      Brigitte_Sprites_52: -287102723
+      Brigitte_Sprites_53: 1427009970
+      Brigitte_Sprites_54: 1319685601
+      Brigitte_Sprites_55: -1005043705
+      Brigitte_Sprites_56: -1880682835
+      Brigitte_Sprites_57: 680288631
+      Brigitte_Sprites_58: 74828020
+      Brigitte_Sprites_59: 1253962878
+      Brigitte_Sprites_6: 679760801
+      Brigitte_Sprites_60: 52611927
+      Brigitte_Sprites_61: -330637539
+      Brigitte_Sprites_62: -1877025201
+      Brigitte_Sprites_63: -1311640539
+      Brigitte_Sprites_64: -1036185350
+      Brigitte_Sprites_65: -1245886951
+      Brigitte_Sprites_66: -10107776
+      Brigitte_Sprites_67: 1397365617
+      Brigitte_Sprites_68: -1132978007
+      Brigitte_Sprites_69: -1797505766
+      Brigitte_Sprites_7: -28482460
+      Brigitte_Sprites_70: 938878243
+      Brigitte_Sprites_71: -1263590251
+      Brigitte_Sprites_72: -1726634630
+      Brigitte_Sprites_73: -933714805
+      Brigitte_Sprites_74: 1711362823
+      Brigitte_Sprites_75: 1925767546
+      Brigitte_Sprites_76: -1187723670
+      Brigitte_Sprites_77: 1232137178
+      Brigitte_Sprites_78: -94363439
+      Brigitte_Sprites_79: 712181802
+      Brigitte_Sprites_8: 458846276
+      Brigitte_Sprites_80: 1346304506
+      Brigitte_Sprites_81: 1444059541
+      Brigitte_Sprites_82: -309698327
+      Brigitte_Sprites_83: -1320764039
+      Brigitte_Sprites_84: -812572615
+      Brigitte_Sprites_85: -157561485
+      Brigitte_Sprites_86: 1626513604
+      Brigitte_Sprites_87: -1336733196
+      Brigitte_Sprites_88: 1025521904
+      Brigitte_Sprites_89: 438228330
+      Brigitte_Sprites_9: 432070380
+      Brigitte_Sprites_90: -131165710
+      Brigitte_Sprites_91: 7516379
+      Brigitte_Sprites_92: 476382812
+      Brigitte_Sprites_93: -1059252802
+      Brigitte_Sprites_94: -1642323580
+      Brigitte_Sprites_95: 2021761639
+      Brigitte_Sprites_96: 952114299
+      Brigitte_Sprites_97: 1516741417
+      Brigitte_Sprites_98: -1782626283
+      Brigitte_Sprites_99: 1178027548
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

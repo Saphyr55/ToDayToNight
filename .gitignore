@@ -1,0 +1,46 @@
+# Unity caches and local settings
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Build output
+/[Bb]uild/
+/[Bb]uilds/
+/[Ee]xported[Oo]bj/
+/*.apk
+/*.aab
+/*.unitypackage
+
+# IDE caches and generated project files
+/.vs/
+/.idea/
+/.vscode/
+/*.csproj
+/*.sln
+/*.slnx
+/*.unityproj
+*.DotSettings.user
+*.user
+*.suo
+*.userprefs
+
+# Local diagnostics and OS metadata
+/*.log
+/sysinfo.txt
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Report
+/Report/*.aux
+/Report/*.fdb_latexmk
+/Report/*.fls
+/Report/*.log
+/Report/*.out
+/Report/*.synctex.gz
+/Report/*.tex
+

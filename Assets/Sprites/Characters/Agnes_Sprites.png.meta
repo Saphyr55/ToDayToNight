@@ -1,0 +1,3352 @@
+fileFormatVersion: 2
+guid: dd27241af32b5504f9cdf35d265243a7
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Agnes_Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 616
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddca9a45e7324b14a8bc93fc6fe09368
+      internalID: -1995980117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 616
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8e4ed5731a7599439d9451f0a495df3
+      internalID: -439889401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 616
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e31fad30b013a42b5e78460ce8cebb
+      internalID: 1437538205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 616
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec794626b611c1442934d440d4594a6f
+      internalID: -1907771230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 616
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23ad9762da90d047a25a521070c3e35
+      internalID: -1923085464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 616
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7b1bf9f5a66dc4bb16c3656349c260
+      internalID: 1607421133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 616
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 612f9b27943d9ea42ac9a44bef5e4473
+      internalID: -1166788661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 616
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2276cc16514cb4788e173b75cc2376
+      internalID: 2033140270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 616
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4846908d951db6f41ab02cbfcfdc8170
+      internalID: 1099773172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 616
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785686b330e46ed4bb946dc438be03f0
+      internalID: -1372517148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 572
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 342334bac2590c342b89dc6a69c11372
+      internalID: -1559985329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 572
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fec486999eabab43adccd3e93df5710
+      internalID: -338995317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 573
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28d12a9eec7cdc14a9ef905ceee0e3e8
+      internalID: 617840552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 573
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 671b736a59913fb47bf8cd0cc002b1f1
+      internalID: -673902476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 572
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a2922072a612a146abd4a1677abdd91
+      internalID: -2084314757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 573
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f3be66a6880554b86f37f46c0fd8a3
+      internalID: -97802735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 573
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cd1eeb4fcad7804c8f6d95e48809b6e
+      internalID: -914730826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 572
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e38561f9ec31bd48afa2c660fc828a0
+      internalID: -1750455479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 573
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9609b7ccbc67c3418d26e3cf65339a2
+      internalID: -2055767100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 573
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c7f0ec218353145b317a3a1a29d92e
+      internalID: -942302167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 528
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a016480c4d61a3b45a763ebf83d54f05
+      internalID: 1734825991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 529
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e0de72d54e6000478287191ab81d679
+      internalID: 13408599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 529
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 569223f3f4d1291418655c90d4095c64
+      internalID: 559659366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 528
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 222d15dc62a6f144aae8fc0f4579fca1
+      internalID: -581346086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 528
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cc7c3e4b15620447ae7ecb9fe54cc46
+      internalID: -1962956207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 528
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b579fdd6addcb0e4c998a1f3675e821e
+      internalID: 2087730831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 529
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1e727a61f99dfc49a7e634722aea81b
+      internalID: -212401996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 529
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adae7c0afa44a3b4e88914e9fc9b905a
+      internalID: -1294996764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 529
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e5a2526ff627047bf02dce6346ef58
+      internalID: 951444245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 528
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb524213f8d6134a92d3ac4b1077b26
+      internalID: -2047398557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 484
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d950afb972320734a86f87ccd4184f20
+      internalID: 860075665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 484
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 119503ef62e3fa244b601ebab743c259
+      internalID: 280800884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 484
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e9a6906eae2db489bae3de9f5820c2
+      internalID: -2044781294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 484
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37b26f101e3b4d547b6431d6fb2b726e
+      internalID: 60415178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 484
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6aa436b0285e434f8ed2ff97d1b54bf
+      internalID: -161956897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 485
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2884d03106b6eb5448f9213fd5bc60f2
+      internalID: -927473949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 484
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09dabe62cacbe2042b4ce8befad2e9ec
+      internalID: -716368695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 484
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bddeab61ff6a9f4bbcc4f5f4f13256f
+      internalID: 1404279724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_38
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 485
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb62e764f03cf44f94550aa6ab68037
+      internalID: 469745837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_39
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 484
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15e2e1b77152ccd47bcf1178540ae801
+      internalID: 1842938100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_40
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 440
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376a4f8ae05f9d54eb1877174bde55ba
+      internalID: -1252303285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_41
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 440
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed78db6ac69a5543b4ad17df702dcc4
+      internalID: 1891293011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_42
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 440
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec648f267c8b57f4eab8cbc4afe0e0eb
+      internalID: 1712431565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_43
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 440
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56cac43210ed68c429ebc242559bf821
+      internalID: -644377249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_44
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 440
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55e889fa96840164c998be67a1603e5e
+      internalID: 959308014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_45
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 440
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f06deb363b420254da005922e56db5eb
+      internalID: -1548286425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_46
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 440
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ab79bc40cab3554fb906f9c412e1bb6
+      internalID: -350862592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_47
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 440
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b09dca514c3a52429c0001580bc60de
+      internalID: 249935787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_48
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 440
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc21fd60f1ddbf4aaad25b2223e95ac
+      internalID: -466726575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_49
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 440
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1134a03196d031d4e9142985db06bc36
+      internalID: -1775844785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_50
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 396
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1894bf4e8323f314ab2a8e89776b0c74
+      internalID: 901469432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_51
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 396
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8b86eb185ae154db35e2478d4cad6e
+      internalID: 607613359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_52
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 396
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be49afb767498464ebf6ecc6714e5cc8
+      internalID: 660630440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_53
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 396
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7a6c40928e6fd42b957a7c6754660c
+      internalID: 10080464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_54
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 396
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb01f21da63f89347a64f299ed2b8fc5
+      internalID: 1994290475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_55
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 396
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bed2f24287ff254193c5c7dea579c77
+      internalID: 1854064139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_56
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 396
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a69e27a9318f01e4d9f86f0169f12b6f
+      internalID: -2013556554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_57
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 396
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12d48a7b00ff57d409712a328f07676e
+      internalID: -154183171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_58
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 396
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 256c4d5d23e3eb347ba445fbdbaf86db
+      internalID: 1701618046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_59
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 396
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cdb4f120d5e41e42b2df04bc3d246da
+      internalID: 1970140005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 353
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d06fc0284825934ca586e2821d2a85a
+      internalID: 1303297739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_61
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 352
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8efe08df2969ef4bbaa2eab875158d2
+      internalID: 1361713959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_62
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 352
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f50d369349158241996c244ca35220f
+      internalID: -1353863228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_63
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 352
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8506c4effa1f57d439d96cd4fa86ffac
+      internalID: 1012116279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_64
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 352
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83701c70935b5864ea2e7528fba8123a
+      internalID: 1982217048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_65
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 352
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28571b0bd155b64690bb6722c6988da
+      internalID: -1334080504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_66
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 352
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7863d2da7f7fc5143b5e4f90216f8ab8
+      internalID: -534231983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_67
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 353
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b739729b822315c42872fdab64df9cdf
+      internalID: 1481506131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_68
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 360
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9daeacb9335d4ee44bb88305d9784d3b
+      internalID: 1835178911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_69
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 352
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c00e1f78377bc1e4dbd4768130757d42
+      internalID: 1432650629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_70
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 308
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dacac7760b122e47a2db723efd02976
+      internalID: -704974558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_71
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 308
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9196e3245ebadf429f6b40212eac50f
+      internalID: -1787862952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_72
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 308
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ecb336ec0fc51d4c83fd7bb55eb2482
+      internalID: 927011057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_73
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 308
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d76c4d8a267ca748bd16dab0d25f584
+      internalID: -368594681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_74
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 308
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fcd4a511b2b2ff42aeb6d202f5db3ef
+      internalID: -1901376885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_75
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 308
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78831a7a35e59644b905f5e5809d08fc
+      internalID: 1029327583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_76
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 308
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88f5761ab826e4242bfc6aaff12af443
+      internalID: 45593390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_77
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 308
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e84bd356c89d5f84b9ab23ab559f0989
+      internalID: -1616083712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_78
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 308
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ff8f1a9fe126af438569b7834472496
+      internalID: -1362296228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_79
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 308
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c238ad446657c3b4fb07fbe346d09f00
+      internalID: -710623315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_80
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 264
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 885c9932bdc13b549b4a54128cd27d59
+      internalID: 95430174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_81
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 265
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c05bbf01a258d4245b618f8a7621657a
+      internalID: -2079035416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_82
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 265
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28c149ee72fc72749a6bec6200935753
+      internalID: 24200432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_83
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 264
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01de744578e18b7428800070ee495e1c
+      internalID: 133729083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_84
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 265
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b88eaaeb71e8cf641946b14c191394e0
+      internalID: -375961084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_85
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 265
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f305f4664e331af479402faf41529bde
+      internalID: 1225879896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_86
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 264
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da64435dadf37164584b1d5a81569161
+      internalID: 1616381394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_87
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 265
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6683b1f689d388e4888d32ebf9364c24
+      internalID: 1160770721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_88
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 265
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9d3e18e5c7b0ae44aeab75e1e848a14
+      internalID: 1730347292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_89
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 264
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b6875cdd33701449048a3388267567
+      internalID: 274390560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_90
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 221
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84299cf0aebfea84890bde84fb21e47f
+      internalID: -1020957083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_91
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 221
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5075afeca36e1014ca11bbb5e8e44c9e
+      internalID: 349623673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_92
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 220
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 485fae9ff5fc2bf469dd005908b23976
+      internalID: 1540414117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_93
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 220
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 867d102c1cf8e8e4cbc2c85e01faeda6
+      internalID: 1136659877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_94
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 220
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7079be73baad98b4e8f54b9f71845cb0
+      internalID: -1641551055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_95
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 221
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee30ec5b0490e44bbeb508e6f4b8f70
+      internalID: -1349119994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_96
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 221
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89fb35fbdd705554f9badcbc1a40e943
+      internalID: -1823168889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_97
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 221
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c675d858a77cd4042a09c9d1518468c5
+      internalID: -575510551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_98
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 220
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a939fd9671ea03248ba2bea66695a87c
+      internalID: -1962106109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_99
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 220
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ca5fa5ff226824d84f539e40773c09
+      internalID: 539457247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_100
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 176
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e36775b7b5f4d4c8925fb7794c3592
+      internalID: -1688641172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_101
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 176
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d85fb57af1c85448e2918b6caec81e
+      internalID: -1567720341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_102
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 176
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2acc370dbc1c4d042b8bf4ad5382d0d1
+      internalID: -1482199434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_103
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 176
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ef3753fae24a3c44afb0c4cff87f2b0
+      internalID: -1404095974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_104
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 177
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af2bdea1738c124c9f03800ac16ccd8
+      internalID: -1228178142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_105
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 176
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5b52628cb6d514b9cb469145f397c3
+      internalID: 835687540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_106
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 176
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18149052d36662943af513d2ad9ae7ce
+      internalID: -111803155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_107
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 177
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6dc6b72717d5a4439b66b5f66da2c3c
+      internalID: 1815427575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_108
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 176
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebcecffae1bc15f4bb85ecdca514ba89
+      internalID: 1073202013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_109
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 176
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc86314f62852b146b8500d17aed371d
+      internalID: -1732995309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_110
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 132
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5292d6b9490e7754abaaa370284f80c4
+      internalID: 1493485517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_111
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 132
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1d4ba101f859b54a8eb1ff458671822
+      internalID: 1470356479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_112
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 132
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c554f4b528a8cfc4da645b9619196d0b
+      internalID: -1622938962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_113
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 132
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff8c035ecb87514ba750d06ec5ac86a
+      internalID: -2048254996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_114
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 132
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b5de86afbb0af4a9c0421db0fde90c
+      internalID: 340333081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_115
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 132
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d1ca17627ae0d48b6f9e8b5496314e
+      internalID: -2016513530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_116
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 132
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfde2d55d7adde444a3ea2f5aa87cc24
+      internalID: 345421338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_117
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 132
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b588177f7529243a64cb8beaf201b7
+      internalID: 1685326550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_118
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 132
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1742d2e2f43c2349a67ffbe848e1a80
+      internalID: -691526084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_119
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 132
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bfffb3571e8f354c9f4b67984f98aa4
+      internalID: -1706311934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_120
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 88
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 377b93b022bf4f84e97bbcb365c1748b
+      internalID: 1729301237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_121
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 89
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5720931d36be5834ea950d3de3c5f40e
+      internalID: 530971466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_122
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 88
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cba0e94c0f951c4ab5b0aca640d8560
+      internalID: -2113617643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_123
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 88
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d670fd8d02a01049926fedd78dd662b
+      internalID: 1690173032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_124
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 88
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c8378fd34767b3449ba079ad684dd17
+      internalID: -1301841926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_125
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 88
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89dab7481408a634a9a3f84d527acc8e
+      internalID: -1809534186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_126
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 96
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad09b8b56cf383f489d2c4aca2b3c620
+      internalID: 1946792326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_127
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 96
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33d2f994258e222418726d6fbff6e8c0
+      internalID: -364167813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_128
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 96
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a8a518bb74aa4b48af812802b886b95
+      internalID: -1899644551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_129
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 96
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 600379874812cc1469631b5a215d4a63
+      internalID: 385971926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_130
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 45
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96a5aa8483e09fe449728be9307ef6d7
+      internalID: 1908235770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_131
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 44
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03420a2ba568f80499c40f74d70ea77d
+      internalID: 1929196162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_132
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 44
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22031a9b8486afe4780e80c5e02416d3
+      internalID: 847714023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_133
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 44
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e8705fc8ca93d4eb6b1e16a8f374e4
+      internalID: 1153386455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_134
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 44
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a96a1fa3c268a1e458206f6500e14038
+      internalID: -1849442169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_135
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbdf65ef0beb8c94bb6501bd4a0a707b
+      internalID: 126888047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_136
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 0
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b33adf170673caf458cb2887e91960be
+      internalID: 399790080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_137
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96040a9a4904dcd4a992b2d3fc6a5fb5
+      internalID: 1557919524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_138
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 0
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7fcbdb6e7e9ff42ac9bb6dd161fa0e
+      internalID: -1445143513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Agnes_Sprites_139
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 8
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5ce76edfc17da4e8856e8ccfee7138
+      internalID: 540133267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 23858b86920810449b12e5e0dcbbb810
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Agnes_Sprites_0: -1995980117
+      Agnes_Sprites_1: -439889401
+      Agnes_Sprites_10: -1559985329
+      Agnes_Sprites_100: -1688641172
+      Agnes_Sprites_101: -1567720341
+      Agnes_Sprites_102: -1482199434
+      Agnes_Sprites_103: -1404095974
+      Agnes_Sprites_104: -1228178142
+      Agnes_Sprites_105: 835687540
+      Agnes_Sprites_106: -111803155
+      Agnes_Sprites_107: 1815427575
+      Agnes_Sprites_108: 1073202013
+      Agnes_Sprites_109: -1732995309
+      Agnes_Sprites_11: -338995317
+      Agnes_Sprites_110: 1493485517
+      Agnes_Sprites_111: 1470356479
+      Agnes_Sprites_112: -1622938962
+      Agnes_Sprites_113: -2048254996
+      Agnes_Sprites_114: 340333081
+      Agnes_Sprites_115: -2016513530
+      Agnes_Sprites_116: 345421338
+      Agnes_Sprites_117: 1685326550
+      Agnes_Sprites_118: -691526084
+      Agnes_Sprites_119: -1706311934
+      Agnes_Sprites_12: 617840552
+      Agnes_Sprites_120: 1729301237
+      Agnes_Sprites_121: 530971466
+      Agnes_Sprites_122: -2113617643
+      Agnes_Sprites_123: 1690173032
+      Agnes_Sprites_124: -1301841926
+      Agnes_Sprites_125: -1809534186
+      Agnes_Sprites_126: 1946792326
+      Agnes_Sprites_127: -364167813
+      Agnes_Sprites_128: -1899644551
+      Agnes_Sprites_129: 385971926
+      Agnes_Sprites_13: -673902476
+      Agnes_Sprites_130: 1908235770
+      Agnes_Sprites_131: 1929196162
+      Agnes_Sprites_132: 847714023
+      Agnes_Sprites_133: 1153386455
+      Agnes_Sprites_134: -1849442169
+      Agnes_Sprites_135: 126888047
+      Agnes_Sprites_136: 399790080
+      Agnes_Sprites_137: 1557919524
+      Agnes_Sprites_138: -1445143513
+      Agnes_Sprites_139: 540133267
+      Agnes_Sprites_14: -2084314757
+      Agnes_Sprites_15: -97802735
+      Agnes_Sprites_16: -914730826
+      Agnes_Sprites_17: -1750455479
+      Agnes_Sprites_18: -2055767100
+      Agnes_Sprites_19: -942302167
+      Agnes_Sprites_2: 1437538205
+      Agnes_Sprites_20: 1734825991
+      Agnes_Sprites_21: 13408599
+      Agnes_Sprites_22: 559659366
+      Agnes_Sprites_23: -581346086
+      Agnes_Sprites_24: -1962956207
+      Agnes_Sprites_25: 2087730831
+      Agnes_Sprites_26: -212401996
+      Agnes_Sprites_27: -1294996764
+      Agnes_Sprites_28: 951444245
+      Agnes_Sprites_29: -2047398557
+      Agnes_Sprites_3: -1907771230
+      Agnes_Sprites_30: 860075665
+      Agnes_Sprites_31: 280800884
+      Agnes_Sprites_32: -2044781294
+      Agnes_Sprites_33: 60415178
+      Agnes_Sprites_34: -161956897
+      Agnes_Sprites_35: -927473949
+      Agnes_Sprites_36: -716368695
+      Agnes_Sprites_37: 1404279724
+      Agnes_Sprites_38: 469745837
+      Agnes_Sprites_39: 1842938100
+      Agnes_Sprites_4: -1923085464
+      Agnes_Sprites_40: -1252303285
+      Agnes_Sprites_41: 1891293011
+      Agnes_Sprites_42: 1712431565
+      Agnes_Sprites_43: -644377249
+      Agnes_Sprites_44: 959308014
+      Agnes_Sprites_45: -1548286425
+      Agnes_Sprites_46: -350862592
+      Agnes_Sprites_47: 249935787
+      Agnes_Sprites_48: -466726575
+      Agnes_Sprites_49: -1775844785
+      Agnes_Sprites_5: 1607421133
+      Agnes_Sprites_50: 901469432
+      Agnes_Sprites_51: 607613359
+      Agnes_Sprites_52: 660630440
+      Agnes_Sprites_53: 10080464
+      Agnes_Sprites_54: 1994290475
+      Agnes_Sprites_55: 1854064139
+      Agnes_Sprites_56: -2013556554
+      Agnes_Sprites_57: -154183171
+      Agnes_Sprites_58: 1701618046
+      Agnes_Sprites_59: 1970140005
+      Agnes_Sprites_6: -1166788661
+      Agnes_Sprites_60: 1303297739
+      Agnes_Sprites_61: 1361713959
+      Agnes_Sprites_62: -1353863228
+      Agnes_Sprites_63: 1012116279
+      Agnes_Sprites_64: 1982217048
+      Agnes_Sprites_65: -1334080504
+      Agnes_Sprites_66: -534231983
+      Agnes_Sprites_67: 1481506131
+      Agnes_Sprites_68: 1835178911
+      Agnes_Sprites_69: 1432650629
+      Agnes_Sprites_7: 2033140270
+      Agnes_Sprites_70: -704974558
+      Agnes_Sprites_71: -1787862952
+      Agnes_Sprites_72: 927011057
+      Agnes_Sprites_73: -368594681
+      Agnes_Sprites_74: -1901376885
+      Agnes_Sprites_75: 1029327583
+      Agnes_Sprites_76: 45593390
+      Agnes_Sprites_77: -1616083712
+      Agnes_Sprites_78: -1362296228
+      Agnes_Sprites_79: -710623315
+      Agnes_Sprites_8: 1099773172
+      Agnes_Sprites_80: 95430174
+      Agnes_Sprites_81: -2079035416
+      Agnes_Sprites_82: 24200432
+      Agnes_Sprites_83: 133729083
+      Agnes_Sprites_84: -375961084
+      Agnes_Sprites_85: 1225879896
+      Agnes_Sprites_86: 1616381394
+      Agnes_Sprites_87: 1160770721
+      Agnes_Sprites_88: 1730347292
+      Agnes_Sprites_89: 274390560
+      Agnes_Sprites_9: -1372517148
+      Agnes_Sprites_90: -1020957083
+      Agnes_Sprites_91: 349623673
+      Agnes_Sprites_92: 1540414117
+      Agnes_Sprites_93: 1136659877
+      Agnes_Sprites_94: -1641551055
+      Agnes_Sprites_95: -1349119994
+      Agnes_Sprites_96: -1823168889
+      Agnes_Sprites_97: -575510551
+      Agnes_Sprites_98: -1962106109
+      Agnes_Sprites_99: 539457247
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3697 @@
+fileFormatVersion: 2
+guid: ea1bffd05d2b34c49879ddf31fc81d36
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Krauser_Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 704
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f945dca936942b547959dfac5a3703dc
+      internalID: -1057572002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 704
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a5c7718ae5297499e01d0720ee1e98
+      internalID: 180120786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 704
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b7b4a21f2e5f2f49af01c255607073e
+      internalID: -807527669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 704
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8697d2d00ea47ec4cb0e61822efb69ec
+      internalID: -69980346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 704
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 003da6601a429864d9183e4e48d3686f
+      internalID: 690567924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 704
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32bbc044ce19cda4e8bbc253728dae45
+      internalID: 995917706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 704
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2651e173a7c76f446aa6ebe0cc8f951b
+      internalID: 197321250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 704
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 586731b4ff7f9e44aa9bf1c9799aca4c
+      internalID: -60827893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 704
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f3f88c2fd6186b46b90e0c3f877966d
+      internalID: -1548954182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 704
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb813054527a5e4a8decc8c00c4377c
+      internalID: 1606534055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 660
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9de3729d681051a45bd15e131366f240
+      internalID: 1441129435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 660
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89493065d70515448a899e902bb25291
+      internalID: 1012834343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 661
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfc4640eada66d744896048f62e0caa5
+      internalID: -643040268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 661
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1708c0aa0948fc4489bd94500ec7903c
+      internalID: 186046717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 660
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70938f2b2fe3204eb202a9e4e947916
+      internalID: -769895537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 661
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ab85e321568d5846977e5b02073d477
+      internalID: -610005654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 661
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305a01b738c568b4fa38bff9258a34f5
+      internalID: -786826771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 660
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5ccdf684a75b5b4b885f00f0adc9e1e
+      internalID: 2044690845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 661
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795c51f00f1a13a4cabc95586adb4678
+      internalID: 556771505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 661
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c30a38d60c3b0c645adb102ad9880985
+      internalID: 345132472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 616
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6be355593c4ff2468c6d0d2f7c20d69
+      internalID: -1562356898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 617
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12c674eca8f3a0642bc3e17e322ecc2c
+      internalID: 33940758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 617
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd3c561155bdd74a86a49a804e0b83d
+      internalID: -495447494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 616
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6798891b1bccde47b9ef355191aa07a
+      internalID: 1636039346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 616
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f945ebff4804160478597f7558774769
+      internalID: -1562348615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 616
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae302a5d82232fc42b8952393ba87c38
+      internalID: 1979524739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 617
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4482c01587c0342a7ec3d4b7c70ca1
+      internalID: -1825322951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 617
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 895de8182f64600478bf6276076e8f73
+      internalID: -532588431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 617
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9975c5f23ca00d4db63462a3487178d
+      internalID: -356874618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 616
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff453eb0c409d449bc8f60e3c2f2374
+      internalID: 1088134582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 572
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d34f655bcca309144824ed08f01ff171
+      internalID: 898267614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 572
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 018e37f5bc8ecfe45adab512e5597619
+      internalID: -795779988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 572
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cce2029ffe91ff439896e598f1e5b7d
+      internalID: -132569000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 572
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60b26bd3c170c3a438c164ec0235fdf1
+      internalID: -863531211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 572
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54c3a19c2065a554a8bfa93e47883641
+      internalID: -2034495555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 573
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 863573af1466b854f8898bd5512532ba
+      internalID: -346833369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 572
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aaaa11fe2d325044b419a606a934d4b
+      internalID: -776930425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 572
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca5953dc9f9b64246a4b7d4be3d627c6
+      internalID: -1894632763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_38
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 573
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbb27daa2caf9cf469bcb836861eb37e
+      internalID: 973406856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_39
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 572
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb30c971baf1dff40afd27077c5eeb3f
+      internalID: 286461523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_40
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 528
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06ff0cd61c4019344be5bf29f64632ea
+      internalID: 1786299690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_41
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 528
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54d94e7e00e78e04caef1d88d374fa2f
+      internalID: -1297433840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_42
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 528
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa42cb60d0f4945479f9c8a1092adfc9
+      internalID: 960935156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_43
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 528
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9004d6b77584844b8b973a8ab4c8fe4
+      internalID: -1223028866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_44
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 528
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbf7f87a3e7db1a46a6aa6b160908ede
+      internalID: 1722294968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_45
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 528
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3c9629a30a8ad4c9a29d24301ccf57
+      internalID: 1546209239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_46
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 528
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 647e7d9be0382ca4ba2c5b73f1267b46
+      internalID: 2104350896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_47
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 528
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 206e4944a15d66940b2436258a1f727d
+      internalID: 1991745368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_48
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 528
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c1580fba4aef545bdcc8ef8741ff8c
+      internalID: 75517349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_49
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 528
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0600731c75edfb440a5a0391d0c4c9d9
+      internalID: -26611230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_50
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 484
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef369d4833be3684eb5396c6a77fc3df
+      internalID: 1348733401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_51
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 484
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8388ced3e24e4cd4aacfdbad6b2a81c4
+      internalID: 1553874290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_52
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 484
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e30ebaa60b1bf47a81075c978a6263
+      internalID: 914567197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_53
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 484
+        width: 43
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d3bf943ac1ecf94f8e9847f66f602a6
+      internalID: 1814175977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_54
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 484
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64f2a24eb675eaa43ac1e4d07071a786
+      internalID: 2002596765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_55
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 484
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6cac953507a40b49bd34f24a96c5e0e
+      internalID: 219758705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_56
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 484
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20ca8d5cf9db6524c8f8557ae776147e
+      internalID: -2050252905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_57
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 484
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e67064a912c0124987d54be640fb859
+      internalID: -694544922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_58
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 484
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47e3bba986c582f44a8b4c6c2da56603
+      internalID: 1818496394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_59
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 484
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1418150c66a861e40b66e28e348c53a1
+      internalID: 304776400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 441
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 581c101cdcc02934195cce526a247c00
+      internalID: -1579162353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_61
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 440
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d617d4749377cf24c884a70639f3b9b3
+      internalID: 292263519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_62
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 440
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8572ec98007d43479c94f724786a90d
+      internalID: -1394653467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_63
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 440
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e2be6f84fd450e4fa62e2c409b4babb
+      internalID: 1729791251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_64
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 440
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1b64d3e57fb5444d86eb3380962f8d7
+      internalID: -1225977362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_65
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 440
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa88cbcf17461af4abcec63f5d53835e
+      internalID: -650315396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_66
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 440
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c87922d21477ce64c9e4ce3799d760c1
+      internalID: -1743754888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_67
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 441
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd0d49020fbba0468e5184d61b9093d
+      internalID: 283569825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_68
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 448
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 350e10bd60649f3469ff8052f4c4bb9e
+      internalID: -1643506912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_69
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 440
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a762362c53770244b8bcdd10ba7d1a82
+      internalID: 1691550395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_70
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 396
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20ecefe0c81897e459012e430f03d814
+      internalID: 1030705663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_71
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 396
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc54db773a9214443ac249d7d1667d9d
+      internalID: -138414736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_72
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 396
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5296f46efa7ae44ebcbc309bce91f5f
+      internalID: -966198404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_73
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 396
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77fadd480af557d47ac77820999502d0
+      internalID: 1143150577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_74
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 396
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c2d388ded7cb65439f39164652e50c3
+      internalID: -811210529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_75
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 396
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf46e7d002288e4a95cb4931bc21dd1
+      internalID: -857865969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_76
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 396
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 645723568515f89479c7f0abb6584a95
+      internalID: -351283874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_77
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 396
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5bdb067d57103e4093b07dd0332a674
+      internalID: 1785600563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_78
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 396
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14636ea1ccd84af4685b09abcacde7ca
+      internalID: -1129057629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_79
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 396
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281c6f3934a7cf8469d956e43aa2cb5c
+      internalID: -222785324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_80
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 352
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040a734524dbb664fa499a29a73edd85
+      internalID: -1666264373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_81
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 353
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 048383fd9c7999e43ae727bdc44ca326
+      internalID: -1563712110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_82
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 353
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da12878c1c587b45a1c1823727fe8ac
+      internalID: 846265886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_83
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 352
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de9481fa4ab643d4fa8404bba437b15b
+      internalID: -742331036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_84
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 353
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75bc6bd425513441b22f450491c09d4
+      internalID: 864612482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_85
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 353
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63cb0041cc5655e49a2ae24b2f19275e
+      internalID: 112625781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_86
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 352
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e44033617b14ae4ebb59dd56d2efe5f
+      internalID: 428304811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_87
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 353
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06fb345fa856c5b4f99078ef3675446e
+      internalID: 356230202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_88
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 353
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a64bb5c148b174c4d9c173b1a19d2935
+      internalID: 1447654157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_89
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 352
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f60171cd03bff34bb02730efc198a0b
+      internalID: 2017108597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_90
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 309
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e00a9715e2115594b8ed2e0b3a4d0a4a
+      internalID: -1399822156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_91
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 309
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c30dd0a8048ae004d9815ac5a502f86b
+      internalID: 2083576471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_92
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 308
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae0ab7db04f306c4bb0b33de8a1e2e71
+      internalID: -1912285787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_93
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 308
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5987d9ab1693e454e89f331ff4ff3701
+      internalID: -1318435479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_94
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 308
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f33014a8cb21c84ab1cf4837b93b158
+      internalID: 1759872277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_95
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 309
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62d9c01c6febf442bbe1bdd0608a675
+      internalID: -1416815788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_96
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 309
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9083fc40081fc245954bc60a33ec444
+      internalID: -92414555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_97
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 309
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2e9cb1262a1d67439f1af19e290a4e8
+      internalID: 1285402467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_98
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 308
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6682c6625e9ce424a9fde717bb93f46a
+      internalID: 1906451562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_99
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 308
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28da3b23feaaec9459488e225a15e066
+      internalID: -65829071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_100
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 264
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd86f7ad828c4f4c9779e2eff428d6c
+      internalID: 1847403637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_101
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 264
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6c4cfb1b23f8b44a97b1353b916545
+      internalID: 1531746511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_102
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 264
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d938e2bea9ae0ec4c9d10c61b59b97b7
+      internalID: -421060604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_103
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 264
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5697851ed420c88459fcf1742e83e147
+      internalID: -114738889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_104
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 265
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f93dd1c0425a70e4183ff17eab33dce9
+      internalID: 1333825912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_105
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 264
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f42683afb6caf74386c8b1f189f4e71
+      internalID: -1278077756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_106
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 264
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bef68512acdf5604f85636c6eff73dc6
+      internalID: -525985432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_107
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 265
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b77ec7b3372780439ce57979155db40
+      internalID: 78080961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_108
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 264
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b74661d34b12284cad0e260a038a50b
+      internalID: 297386101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_109
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 264
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7368d936c781cb34caa9396206c5bcdf
+      internalID: -645529509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_110
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 226
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a3fa657ed17dcb47934c9ddb3795e4c
+      internalID: -353641330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_111
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 226
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0557c4fd3f6287d4da4c7a1bc09ea01f
+      internalID: -920543314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_112
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 226
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3453b428e204f241922cf782b130e29
+      internalID: 697490624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_113
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 226
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61a8c81d4cf81f14b83866a5f39b54ab
+      internalID: -181748102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_114
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 226
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d01b649e81ddbc45a2ddcd27c9c8216
+      internalID: -1125179910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_115
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 226
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8b0d2b395c4f64994b80c2a4614356
+      internalID: -1767926766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_116
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 226
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40dd684adc1e8424b966093e654589ed
+      internalID: -1471993616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_117
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 226
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8840536b9ffe14d873fb18ef67402f
+      internalID: -240072300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_118
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 226
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df537bd2cdfd92a429e65223aa56a412
+      internalID: 511038621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_119
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 226
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c910bad85053f5468376a627c892579
+      internalID: -346196821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_120
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 182
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85f1c0acaabb64479fc6558bd7e88dc
+      internalID: 2020154902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_121
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 183
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795d85d2d5c61314ebc005366da17273
+      internalID: 1161737878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_122
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 182
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad3d048ee122554193eb920167282cf
+      internalID: 162934588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_123
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 182
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc21a153f75cdb4f973122fbd5061c8
+      internalID: 1311440171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_124
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 182
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a536e18ec0ae440a1bdc6ad3940ca6
+      internalID: -526328748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_125
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 182
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 881810c70dea36a4fbc9a15cc8943fb6
+      internalID: 1246866231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_126
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 190
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48c3845bef8b3854994dea945ca05529
+      internalID: 367808986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_127
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 190
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e2546479633be4d8f55d7bd0766682
+      internalID: 855822896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_128
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 190
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a16fb3105afb4046ab5e00262449f1b
+      internalID: -574219296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_129
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 190
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 504c553c4dcb86440a642ac3091f0d00
+      internalID: -1340680851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_130
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 138
+        width: 54
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a195bddb2221cf4ea47e2e150fcd875
+      internalID: -1632726023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_131
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 138
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1b39d8ce300b8546a31e25f5e76dfa9
+      internalID: 312319235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_132
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 138
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77d302d3c19d2a84db89670f2d8290e6
+      internalID: 850166348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_133
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 138
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f2cbcb3d12bf3944b3d4e7f006dfa29
+      internalID: -1950265895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_134
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 138
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea940bae5d762b4f830e3b56f297e76
+      internalID: 60956404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_135
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 89
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e1551a9def315f449cf3d261679e32d
+      internalID: 1403746358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_136
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 89
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 525385b198d2ca743a568f073409f1e8
+      internalID: 437809324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_137
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 89
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c42418ef7fa014d8dfdf86d0cc8b09
+      internalID: 637656747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_138
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 89
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1af8b7f8d5a5b44b054e30dce9c22d
+      internalID: -680924998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_139
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 89
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22f9e8760ca3bca4d8a04e59e2b32666
+      internalID: -2085703907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_140
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 89
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907d2dbf2ea4c4144b6b5585ccc83ce1
+      internalID: 36471775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_141
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 89
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63d20e9ab8975bd46bfa5f7b689c61e9
+      internalID: -81021731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_142
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 89
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92999d8a24edff64a846411f37eeece1
+      internalID: -643910242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_143
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 89
+        width: 24
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8262290abfbb9e428d9afaa12b898d0
+      internalID: -1229469350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_144
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 89
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7f64d51e256d784eaf483fd467fed15
+      internalID: -1139497421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_145
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 45
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e60509f290d96f4086e3a8973c7d1b9
+      internalID: 2038426945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_146
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 45
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c5b2fef4db1bc4c94a4ed972d8748e
+      internalID: 934495752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_147
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 45
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db808a8b48560db40b1e4bc1835e65b5
+      internalID: 1024666765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_148
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 45
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fa36147ae043544799d00984340a98e
+      internalID: 1633950364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_149
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 45
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33a1acb80f33ded468dd01e8aeeebf0b
+      internalID: 1888526579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_150
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 45
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d22d05ba394818499f73b7d64f781f5
+      internalID: -1550459534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_151
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 169f4d5a0a23d53468152c05b8948c38
+      internalID: -241763672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_152
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73333ca20af0c0e4aa12f3051adbf4cf
+      internalID: -1491966432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_153
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 1
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb1cfba91ddcae469a5eeabaa426f2a
+      internalID: -1942828908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krauser_Sprites_154
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 9
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5e6324323d3aa04ab5cb0d71a4519af
+      internalID: 2019826960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 43016b88ab4e7b14e9545e696ad836ae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Krauser_Sprites_0: -1057572002
+      Krauser_Sprites_1: 180120786
+      Krauser_Sprites_10: 1441129435
+      Krauser_Sprites_100: 1847403637
+      Krauser_Sprites_101: 1531746511
+      Krauser_Sprites_102: -421060604
+      Krauser_Sprites_103: -114738889
+      Krauser_Sprites_104: 1333825912
+      Krauser_Sprites_105: -1278077756
+      Krauser_Sprites_106: -525985432
+      Krauser_Sprites_107: 78080961
+      Krauser_Sprites_108: 297386101
+      Krauser_Sprites_109: -645529509
+      Krauser_Sprites_11: 1012834343
+      Krauser_Sprites_110: -353641330
+      Krauser_Sprites_111: -920543314
+      Krauser_Sprites_112: 697490624
+      Krauser_Sprites_113: -181748102
+      Krauser_Sprites_114: -1125179910
+      Krauser_Sprites_115: -1767926766
+      Krauser_Sprites_116: -1471993616
+      Krauser_Sprites_117: -240072300
+      Krauser_Sprites_118: 511038621
+      Krauser_Sprites_119: -346196821
+      Krauser_Sprites_12: -643040268
+      Krauser_Sprites_120: 2020154902
+      Krauser_Sprites_121: 1161737878
+      Krauser_Sprites_122: 162934588
+      Krauser_Sprites_123: 1311440171
+      Krauser_Sprites_124: -526328748
+      Krauser_Sprites_125: 1246866231
+      Krauser_Sprites_126: 367808986
+      Krauser_Sprites_127: 855822896
+      Krauser_Sprites_128: -574219296
+      Krauser_Sprites_129: -1340680851
+      Krauser_Sprites_13: 186046717
+      Krauser_Sprites_130: -1632726023
+      Krauser_Sprites_131: 312319235
+      Krauser_Sprites_132: 850166348
+      Krauser_Sprites_133: -1950265895
+      Krauser_Sprites_134: 60956404
+      Krauser_Sprites_135: 1403746358
+      Krauser_Sprites_136: 437809324
+      Krauser_Sprites_137: 637656747
+      Krauser_Sprites_138: -680924998
+      Krauser_Sprites_139: -2085703907
+      Krauser_Sprites_14: -769895537
+      Krauser_Sprites_140: 36471775
+      Krauser_Sprites_141: -81021731
+      Krauser_Sprites_142: -643910242
+      Krauser_Sprites_143: -1229469350
+      Krauser_Sprites_144: -1139497421
+      Krauser_Sprites_145: 2038426945
+      Krauser_Sprites_146: 934495752
+      Krauser_Sprites_147: 1024666765
+      Krauser_Sprites_148: 1633950364
+      Krauser_Sprites_149: 1888526579
+      Krauser_Sprites_15: -610005654
+      Krauser_Sprites_150: -1550459534
+      Krauser_Sprites_151: -241763672
+      Krauser_Sprites_152: -1491966432
+      Krauser_Sprites_153: -1942828908
+      Krauser_Sprites_154: 2019826960
+      Krauser_Sprites_16: -786826771
+      Krauser_Sprites_17: 2044690845
+      Krauser_Sprites_18: 556771505
+      Krauser_Sprites_19: 345132472
+      Krauser_Sprites_2: -807527669
+      Krauser_Sprites_20: -1562356898
+      Krauser_Sprites_21: 33940758
+      Krauser_Sprites_22: -495447494
+      Krauser_Sprites_23: 1636039346
+      Krauser_Sprites_24: -1562348615
+      Krauser_Sprites_25: 1979524739
+      Krauser_Sprites_26: -1825322951
+      Krauser_Sprites_27: -532588431
+      Krauser_Sprites_28: -356874618
+      Krauser_Sprites_29: 1088134582
+      Krauser_Sprites_3: -69980346
+      Krauser_Sprites_30: 898267614
+      Krauser_Sprites_31: -795779988
+      Krauser_Sprites_32: -132569000
+      Krauser_Sprites_33: -863531211
+      Krauser_Sprites_34: -2034495555
+      Krauser_Sprites_35: -346833369
+      Krauser_Sprites_36: -776930425
+      Krauser_Sprites_37: -1894632763
+      Krauser_Sprites_38: 973406856
+      Krauser_Sprites_39: 286461523
+      Krauser_Sprites_4: 690567924
+      Krauser_Sprites_40: 1786299690
+      Krauser_Sprites_41: -1297433840
+      Krauser_Sprites_42: 960935156
+      Krauser_Sprites_43: -1223028866
+      Krauser_Sprites_44: 1722294968
+      Krauser_Sprites_45: 1546209239
+      Krauser_Sprites_46: 2104350896
+      Krauser_Sprites_47: 1991745368
+      Krauser_Sprites_48: 75517349
+      Krauser_Sprites_49: -26611230
+      Krauser_Sprites_5: 995917706
+      Krauser_Sprites_50: 1348733401
+      Krauser_Sprites_51: 1553874290
+      Krauser_Sprites_52: 914567197
+      Krauser_Sprites_53: 1814175977
+      Krauser_Sprites_54: 2002596765
+      Krauser_Sprites_55: 219758705
+      Krauser_Sprites_56: -2050252905
+      Krauser_Sprites_57: -694544922
+      Krauser_Sprites_58: 1818496394
+      Krauser_Sprites_59: 304776400
+      Krauser_Sprites_6: 197321250
+      Krauser_Sprites_60: -1579162353
+      Krauser_Sprites_61: 292263519
+      Krauser_Sprites_62: -1394653467
+      Krauser_Sprites_63: 1729791251
+      Krauser_Sprites_64: -1225977362
+      Krauser_Sprites_65: -650315396
+      Krauser_Sprites_66: -1743754888
+      Krauser_Sprites_67: 283569825
+      Krauser_Sprites_68: -1643506912
+      Krauser_Sprites_69: 1691550395
+      Krauser_Sprites_7: -60827893
+      Krauser_Sprites_70: 1030705663
+      Krauser_Sprites_71: -138414736
+      Krauser_Sprites_72: -966198404
+      Krauser_Sprites_73: 1143150577
+      Krauser_Sprites_74: -811210529
+      Krauser_Sprites_75: -857865969
+      Krauser_Sprites_76: -351283874
+      Krauser_Sprites_77: 1785600563
+      Krauser_Sprites_78: -1129057629
+      Krauser_Sprites_79: -222785324
+      Krauser_Sprites_8: -1548954182
+      Krauser_Sprites_80: -1666264373
+      Krauser_Sprites_81: -1563712110
+      Krauser_Sprites_82: 846265886
+      Krauser_Sprites_83: -742331036
+      Krauser_Sprites_84: 864612482
+      Krauser_Sprites_85: 112625781
+      Krauser_Sprites_86: 428304811
+      Krauser_Sprites_87: 356230202
+      Krauser_Sprites_88: 1447654157
+      Krauser_Sprites_89: 2017108597
+      Krauser_Sprites_9: 1606534055
+      Krauser_Sprites_90: -1399822156
+      Krauser_Sprites_91: 2083576471
+      Krauser_Sprites_92: -1912285787
+      Krauser_Sprites_93: -1318435479
+      Krauser_Sprites_94: 1759872277
+      Krauser_Sprites_95: -1416815788
+      Krauser_Sprites_96: -92414555
+      Krauser_Sprites_97: 1285402467
+      Krauser_Sprites_98: 1906451562
+      Krauser_Sprites_99: -65829071
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

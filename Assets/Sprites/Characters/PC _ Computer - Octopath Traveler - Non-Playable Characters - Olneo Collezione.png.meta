@@ -1,0 +1,3101 @@
+fileFormatVersion: 2
+guid: ce95da6e052405840a5abbdbde69df69
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 219
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c950191ac1e3a3e4b8f712cb20771b22
+      internalID: -1858161667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_1
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 219
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3aac3a05bad32f4184532b59ee5fe5c
+      internalID: 1699045872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 219
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08c3bdb5f0ef4414e973b8be7d9655b6
+      internalID: -1640984594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_3
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 219
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b64093e43171e64eb97f0b27926928e
+      internalID: -1707027888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_4
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 226
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a8ead0c7aea7604799cc480005dcae8
+      internalID: -360986788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_5
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 226
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfcc461d02b94774fbc69a522295899a
+      internalID: 912808816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_6
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 226
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be26e226130396340a7c009dfd6e8fae
+      internalID: 2098020593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_7
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 226
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b06d430a01647b04db512aba73028309
+      internalID: -1903084063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_8
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 221
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43ceeb5894c37ed4889a3c8033eddd94
+      internalID: 617013694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_9
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 223
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d50a2b4245c59ec4fb957a60a9950a8d
+      internalID: -1105608796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_10
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 223
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12064bd447d5cfd4187b82faca7d2606
+      internalID: -555565032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_11
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 224
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a301756d94ee71c4aa4845b1931345df
+      internalID: -172266776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_12
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 224
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157b5462360bf5f458983a87c47bf368
+      internalID: -1010329909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_13
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 224
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c5bfbd63f4c02b48874524963e12ec9
+      internalID: 1380809003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_14
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 223
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a83dc0182d744e49a10808162830fe6
+      internalID: -942420242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_15
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 221
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a1c043414e9ff419d9512137115da2
+      internalID: 1996493101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_16
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 221
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1cc8a5a5bee674c84d5b6c4914ee40
+      internalID: -2112108981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_17
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 223
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2eae94704386fa42ae717824139f671
+      internalID: -1672791883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_18
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 223
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bca544e32c36764e880b4d59991f933
+      internalID: -2062766236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_19
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 224
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d4b82d774b2bd946a2a586ff0dbae66
+      internalID: 1713313809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_20
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 224
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a19d8b9e34997a4db8b1f2d8cb1e122
+      internalID: 1137820033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_21
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 224
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c0fc3209cf5dd4999aa0136f04366b
+      internalID: 1665776060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_22
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 223
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 474ebc4e9aafe4448b982447fefd3c84
+      internalID: -109455630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_23
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 221
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50b267aaaea1c9247bad316f9b2a6c49
+      internalID: 878599041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 183
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 618fa8838b55f734a8f9c621e36943f0
+      internalID: 742946474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_25
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 184
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be6d2f756087064595997c95d557bfa
+      internalID: 1745270189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_26
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 184
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89969fd2335f9ce4ba8e5f67acacda7e
+      internalID: -1572774626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_27
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 183
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6f164d978fb6bc48be1d6292754b592
+      internalID: -340915159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_28
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 184
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc6428eb908e244492ff0d91154692a
+      internalID: -1165050947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_29
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 184
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc5b2d597fadd74084f54d2d94f44d4
+      internalID: 1214721068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_30
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 182
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8584ccd1782fe145979a78ff8652f15
+      internalID: -1241636779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_31
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 183
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443a5978013fb8544ba044e984f527fe
+      internalID: -1732034712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_32
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 184
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7212915428382438814fe6d59eb839
+      internalID: -1144008600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_33
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 184
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7fa626e44f909a4999273382106bb67
+      internalID: -319647057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_34
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 184
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7a5e31590f614b40b6527e7d4cf3123
+      internalID: 408143739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_35
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 184
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c085a72849d4e4c409810675916484ad
+      internalID: 1888089473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_36
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 183
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2418a5b1a42e54449a8cde71bc94fda2
+      internalID: 1211768174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_37
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 182
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38463549420ec1c4ca47e5fcd448e85d
+      internalID: -1448215486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_38
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 183
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10421a491d91271469f5615e0489ab56
+      internalID: 1758433970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_39
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 184
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1264677902a487f449e3dae79fdac16a
+      internalID: 560739296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_40
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 184
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f24ffa40145febd42a5e14a0d8f9975a
+      internalID: 1717736245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_41
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 184
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5659d0b3782d364388b630621710de8
+      internalID: 663681877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_42
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 184
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd2f2f8611934a45a5211670a83e3f5
+      internalID: 195955243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_43
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 183
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d6cd6201cbf15a4da92ceb9f3137605
+      internalID: -1198032282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_44
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 185
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f72e852897890146b36d6e0bdcec463
+      internalID: -2096314020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_45
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 185
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31314fda1384c84da8cf7449cc23c6b
+      internalID: 1042252945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_46
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 184
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bee6467e7aeaca42afb1908158e8618
+      internalID: -1830118310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_47
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 184
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b23d9d60f762341b653944dc715dc5
+      internalID: -1912830663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 147
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f8a984dc7bd0c4ab7c056104163e37
+      internalID: -227554984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_49
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 147
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b88ab225c370f240a3afd03b243e44e
+      internalID: -1004779085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_50
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 147
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7792a1ec650bd0c479163cfad18c69ae
+      internalID: 1854174539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_51
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 147
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e19413c8a1fbd4c9b11185dfa2500b
+      internalID: 463664190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_52
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 148
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0bd23bd1f7c0d48b1f7506c71925aa
+      internalID: -596321942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_53
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 148
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e2147e319f36e64e92878a0b11e7db9
+      internalID: -1091566569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_54
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 148
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a00793c6d08a7f4fb2f69666caf8788
+      internalID: -54819528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_55
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 148
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9fc95a55abc106448bf0c1967325233
+      internalID: 1139172484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_56
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 148
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 463b5d8e6fc2e4343a65d69136d18fc1
+      internalID: 2043824102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_57
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 148
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b2413ff0c045742ac7941a10a4731f
+      internalID: -257059223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_58
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 145
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac3b87d79fc77b4c8b75adea4526f23
+      internalID: -1247326846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_59
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 145
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b6eb200221bb9749ad6be70c4fe31d6
+      internalID: -282810931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_60
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 145
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e9c2817dceb4554db733d55917ee58c
+      internalID: 266242791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_61
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 145
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d852918ebf686fc4abbd9bb19235ce6a
+      internalID: -2117888647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_62
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 145
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a600c0c27adc64ca93cb7059c83004
+      internalID: -1550416131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_63
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 145
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df1b07087b83c0f4381fcb09408c748a
+      internalID: -1049760235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_64
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 145
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9b97288631f1d84297aabc3f4ee7fd1
+      internalID: 1767281717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_65
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 145
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f9b46bc5eb93dd4981a67935bb82ed0
+      internalID: -1353106158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_66
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 145
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78962e53144a9ea46a83e4ad85a34949
+      internalID: 180852284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_67
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 145
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f98929a48c8ea2845bcc5c6e690b99b9
+      internalID: -1090272716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_68
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 145
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28f16e9025f76644481223aa711dd192
+      internalID: -1827870805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_69
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 145
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c308784cab699fd439e9a65da4056d11
+      internalID: 177030915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_70
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 109
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a180b591f8900134eac86286389ae660
+      internalID: -1759746264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_71
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 109
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93a3f76a7214bbf42a92b958e850d5dc
+      internalID: 919152918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_72
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 109
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71bf4d64ea4d6cf488d75bcbd3b1c2af
+      internalID: -1464643064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_73
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 109
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a636d8f2aa8bd4d9e8122217ff2cfb
+      internalID: -1309115033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_74
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 108
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f74d2247a4072549a7285303e0de8ff
+      internalID: -938575896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_75
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 108
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed38f6f7221bc7448fb60de61334814
+      internalID: -1838256019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_76
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 108
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad890e629fa57144da225e6334fb204f
+      internalID: -1149874791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_77
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 108
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d6cc1c032a987644bac5c056d4152dd
+      internalID: -510540705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_78
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 108
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fab3f7052fbc3f4092f0c770c9de3f5
+      internalID: 1893063556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_79
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 108
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776a939811bba994d94705763a98d061
+      internalID: 1109096480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_80
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 128
+        width: 35
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df1aa7f297389fd4c83d9746b143de45
+      internalID: 1710482471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_81
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 128
+        width: 35
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97c1e2d933633ed498c9c22a20f88f6f
+      internalID: -1906563159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_82
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 108
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58c96c182d305b44bd17a18242af825
+      internalID: 529238321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_83
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 108
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7bfef485ca358348a43a98773485791
+      internalID: 570704067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_84
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 110
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4491a3de70009f944a12bd088d131809
+      internalID: 454638607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_85
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 108
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f357a251b2d4b2341be37b1d156dbdc6
+      internalID: 161258404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_86
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 107
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23516a4cc855c1d4cbd9cc424b629a6b
+      internalID: 1528504062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_87
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 110
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965435471d0f00c4db8615e03523416f
+      internalID: 1831737126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_88
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 108
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54e82de00cb09c04c802b778569c58a5
+      internalID: -1356497624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_89
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 107
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7c1dfcd0c15ae7449674a1bfd288bfa
+      internalID: 1469657922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_90
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 72
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6863e620b0abb63459805f89285f765f
+      internalID: 490075782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_91
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 71
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed26e6c0ec26d3e49801c675fa7ec5a4
+      internalID: 1389897666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_92
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 70
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23f2c87f52949a4a8a522a205a373c6
+      internalID: -1457118813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_93
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 72
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a95c4ff78f0be364bbb1699f57d96fb4
+      internalID: 1544203568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_94
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 71
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f41fcb35bdb6494428b46898d82b45f2
+      internalID: 1050788927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_95
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 70
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 612acd57e052b9f49b5e3e5f6d1b562c
+      internalID: -507991293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_96
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 71
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b72a822374b9548a9743e53ef41c12
+      internalID: 1270101022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_97
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 70
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bcc9e576300e484486bc5c10c30e926
+      internalID: 1359741715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_98
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 69
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9baa87bc8d09594f817998a9e84135b
+      internalID: -1121882619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_99
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 72
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03523c720b855d74ca7c332edbec1d6e
+      internalID: 1090292929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_100
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 71
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7484adcf15807441a319ded12d9d703
+      internalID: 1828960533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_101
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 69
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d4e5d2b82cb554ca50f21b6bdf3471
+      internalID: -1258608859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_102
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 71
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b626902d7215d20419ceb4e4641c0ae5
+      internalID: 1219731363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_103
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 70
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31b8bec9cf5d4d44a90dd818d90dea1
+      internalID: 316163654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_104
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 69
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59bef32be67e4ac47b3f0d4d0eb44e9c
+      internalID: -1285867372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_105
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 72
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb9c268c153b444491c38a003a028ae
+      internalID: 741311388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_106
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 71
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d799a0b9534c5644a1e619cc6c08a84
+      internalID: 2008070908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_107
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 69
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 773557a38bb891c4a847232872b9b1ad
+      internalID: -8485538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_108
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 70
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 537b64d9ee189de4fa1df7ede35d1b84
+      internalID: 1017549170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_109
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 70
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4432ab926464bed4691204c78d539e41
+      internalID: 114702516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_110
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 70
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 223bd368ea59a4f44b60f68c340a0a5c
+      internalID: 1032042419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_111
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 70
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e6d94afc7c058b4b899dd7eceb1d7cb
+      internalID: 570538428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_112
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 70
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1affa3b80f0a8c5438cd3fd514c54b76
+      internalID: 2088029235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_113
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 32
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90af1f85b212ffe4aab517ed88f77a78
+      internalID: 1998999924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_114
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 32
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3da925d5dfaca4b9dcac1e6737d720
+      internalID: 1645958940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_115
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 32
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1c574450cf2814478767e203779a833
+      internalID: 325846281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_116
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 32
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d149eac8a8973b4e978380f2889dd6a
+      internalID: -1231609332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_117
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 33
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfc90467ea8b8254d9769fd53c921d3a
+      internalID: 1053125752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_118
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 32
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28fc7faf5d3167448b77d6f8f4a187d0
+      internalID: 486496048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_119
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 32
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d10469ec8901b704787e859920aa5007
+      internalID: 1286504928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_120
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 33
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae7bcaf3ef2a6549acc2613a7264c75
+      internalID: -1454926726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_121
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 32
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e42ea738ddd63d41a20c64dea3a64e9
+      internalID: -263658048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_122
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 32
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b96cbaa0d131bef40b1f4e2f85594bcd
+      internalID: -1432656454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_123
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 33
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94d881924c543c847b22e3c0a025bb97
+      internalID: 1040688008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_124
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 32
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 253db7c2124701e44a7c52ae23a4fb10
+      internalID: 1188499229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_125
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 32
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3288bfab8025a24a9ef27a0833fbdd9
+      internalID: -66718091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_126
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 33
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a4b87ce13c98a4abfe9a958c232aff
+      internalID: 1952171759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_127
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 32
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a15eabcd1326dc459a923ac9a3bbb95
+      internalID: -1904665463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_128
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 32
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab70cf95bc720f543b8bacb2252d9e6f
+      internalID: 364846348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 802cce00cbb656d4e965e11a1150dcbf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":1,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_0: -1858161667
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_1: 1699045872
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_10: -555565032
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_100: 1828960533
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_101: -1258608859
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_102: 1219731363
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_103: 316163654
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_104: -1285867372
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_105: 741311388
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_106: 2008070908
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_107: -8485538
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_108: 1017549170
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_109: 114702516
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_11: -172266776
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_110: 1032042419
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_111: 570538428
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_112: 2088029235
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_113: 1998999924
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_114: 1645958940
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_115: 325846281
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_116: -1231609332
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_117: 1053125752
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_118: 486496048
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_119: 1286504928
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_12: -1010329909
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_120: -1454926726
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_121: -263658048
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_122: -1432656454
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_123: 1040688008
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_124: 1188499229
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_125: -66718091
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_126: 1952171759
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_127: -1904665463
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_128: 364846348
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_13: 1380809003
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_14: -942420242
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_15: 1996493101
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_16: -2112108981
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_17: -1672791883
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_18: -2062766236
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_19: 1713313809
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_2: -1640984594
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_20: 1137820033
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_21: 1665776060
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_22: -109455630
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_23: 878599041
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_24: 742946474
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_25: 1745270189
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_26: -1572774626
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_27: -340915159
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_28: -1165050947
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_29: 1214721068
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_3: -1707027888
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_30: -1241636779
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_31: -1732034712
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_32: -1144008600
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_33: -319647057
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_34: 408143739
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_35: 1888089473
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_36: 1211768174
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_37: -1448215486
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_38: 1758433970
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_39: 560739296
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_4: -360986788
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_40: 1717736245
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_41: 663681877
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_42: 195955243
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_43: -1198032282
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_44: -2096314020
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_45: 1042252945
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_46: -1830118310
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_47: -1912830663
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_48: -227554984
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_49: -1004779085
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_5: 912808816
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_50: 1854174539
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_51: 463664190
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_52: -596321942
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_53: -1091566569
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_54: -54819528
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_55: 1139172484
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_56: 2043824102
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_57: -257059223
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_58: -1247326846
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_59: -282810931
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_6: 2098020593
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_60: 266242791
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_61: -2117888647
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_62: -1550416131
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_63: -1049760235
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_64: 1767281717
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_65: -1353106158
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_66: 180852284
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_67: -1090272716
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_68: -1827870805
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_69: 177030915
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_7: -1903084063
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_70: -1759746264
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_71: 919152918
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_72: -1464643064
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_73: -1309115033
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_74: -938575896
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_75: -1838256019
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_76: -1149874791
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_77: -510540705
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_78: 1893063556
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_79: 1109096480
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_8: 617013694
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_80: 1710482471
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_81: -1906563159
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_82: 529238321
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_83: 570704067
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_84: 454638607
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_85: 161258404
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_86: 1528504062
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_87: 1831737126
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_88: -1356497624
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_89: 1469657922
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_9: -1105608796
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_90: 490075782
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_91: 1389897666
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_92: -1457118813
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_93: 1544203568
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_94: 1050788927
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_95: -507991293
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_96: 1270101022
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_97: 1359741715
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_98: -1121882619
+      PC _ Computer - Octopath Traveler - Non-Playable Characters - Olneo Collezione_99: 1090292929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
